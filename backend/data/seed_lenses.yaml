@@ -1,0 +1,369 @@
+lenses:
+  - brand: "Sony"
+    line_name: "G Master"
+    model_name: "FE 24-70mm F2.8 GM II"
+    normalized_name: "sony fe 24 70mm f2 8 gm ii"
+    mount: "Sony E"
+    sensor_format: "full_frame"
+    lens_type: "zoom"
+    focal_length_label: "24-70mm"
+    max_aperture_label: "F2.8"
+    release_date: "2022-04-27"
+    status: "active"
+    primary_official_url: "https://www.sony.com/en-ci/lenses/products/sel2470gm2"
+    support_url: "https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel2470gm2/downloads"
+    review_urls: ["https://www.dpreview.com/products/sony/lenses/sony_fe_24-70_2p8_gm_ii"]
+    price_urls: ["https://www.bhphotovideo.com/c/product/1702384-REG/sony_fe_24_70mm_f_2_8_gm.html"]
+    aliases: [{text: "SEL2470GM2", type: "sku", locale: "en-US"}, {text: "Sony 24-70 GM II", type: "short", locale: "en-US"}]
+    notes: "Seed/manual identity row; source URLs are references only."
+    source_items: &sony_zoom_items
+      - source_name: "Sony official product/spec"
+        item_type: "product_page"
+        canonical_url: "https://www.sony.com/en-ci/lenses/products/sel2470gm2"
+        title: "Sony FE 24-70mm F2.8 GM II official product page"
+        citation_label: "Sony official specs"
+      - source_name: "Sony support/firmware"
+        item_type: "support_page"
+        canonical_url: "https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel2470gm2/downloads"
+        title: "Sony FE 24-70mm F2.8 GM II support"
+        citation_label: "Sony support"
+      - source_name: "DPReview"
+        item_type: "review"
+        canonical_url: "https://www.dpreview.com/products/sony/lenses/sony_fe_24-70_2p8_gm_ii"
+        title: "DPReview lens hub reference for Sony FE 24-70mm F2.8 GM II"
+        citation_label: "DPReview metadata"
+      - source_name: "B&H"
+        item_type: "price_page"
+        canonical_url: "https://www.bhphotovideo.com/c/product/1702384-REG/sony_fe_24_70mm_f_2_8_gm.html"
+        title: "B&H price reference for Sony FE 24-70mm F2.8 GM II"
+        citation_label: "B&H seed price"
+  - brand: "Sony"
+    line_name: "G Master"
+    model_name: "FE 50mm F1.4 GM"
+    normalized_name: "sony fe 50mm f1 4 gm"
+    mount: "Sony E"
+    sensor_format: "full_frame"
+    lens_type: "prime"
+    focal_length_label: "50mm"
+    max_aperture_label: "F1.4"
+    release_date: "2023-02-21"
+    status: "active"
+    primary_official_url: "https://www.sony.com/en-ci/lenses/products/sel50f14gm"
+    support_url: "https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel50f14gm/downloads"
+    review_urls: ["https://www.dpreview.com/products/sony/lenses/sony_fe_50_1p4_gm"]
+    price_urls: ["https://www.bhphotovideo.com/c/product/1751725-REG/sony_fe_50mm_f_1_4_gm.html"]
+    aliases: [{text: "SEL50F14GM", type: "sku", locale: "en-US"}, {text: "Sony 50mm F1.4 GM", type: "short", locale: "en-US"}]
+    notes: "Seed/manual identity row."
+    source_items:
+      - {source_name: "Sony official product/spec", item_type: "product_page", canonical_url: "https://www.sony.com/en-ci/lenses/products/sel50f14gm", title: "Sony FE 50mm F1.4 GM official product page", citation_label: "Sony official specs"}
+      - {source_name: "Sony support/firmware", item_type: "support_page", canonical_url: "https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel50f14gm/downloads", title: "Sony FE 50mm F1.4 GM support", citation_label: "Sony support"}
+      - {source_name: "DPReview", item_type: "review", canonical_url: "https://www.dpreview.com/products/sony/lenses/sony_fe_50_1p4_gm", title: "DPReview lens hub reference for Sony FE 50mm F1.4 GM", citation_label: "DPReview metadata"}
+      - {source_name: "B&H", item_type: "price_page", canonical_url: "https://www.bhphotovideo.com/c/product/1751725-REG/sony_fe_50mm_f_1_4_gm.html", title: "B&H price reference for Sony FE 50mm F1.4 GM", citation_label: "B&H seed price"}
+  - brand: "Canon"
+    line_name: "L"
+    model_name: "RF 24-70mm F2.8 L IS USM"
+    normalized_name: "canon rf 24 70mm f2 8 l is usm"
+    mount: "Canon RF"
+    sensor_format: "full_frame"
+    lens_type: "zoom"
+    focal_length_label: "24-70mm"
+    max_aperture_label: "F2.8"
+    release_date: "2019-08-28"
+    status: "active"
+    primary_official_url: "https://www.usa.canon.com/shop/p/rf24-70mm-f2-8-l-is-usm"
+    support_url: "https://www.usa.canon.com/support/"
+    review_urls: ["https://www.lenstip.com/lenses_reviews.html"]
+    price_urls: ["https://www.adorama.com/car2470rf.html"]
+    aliases: [{text: "Canon RF 24-70 L IS", type: "short", locale: "en-US"}]
+    notes: "Seed/manual identity row."
+    source_items:
+      - {source_name: "Canon official product/spec", item_type: "product_page", canonical_url: "https://www.usa.canon.com/shop/p/rf24-70mm-f2-8-l-is-usm", title: "Canon RF 24-70mm F2.8 L IS USM official product page", citation_label: "Canon official specs"}
+      - {source_name: "Canon support/firmware", item_type: "support_page", canonical_url: "https://www.usa.canon.com/support/", title: "Canon RF support reference", citation_label: "Canon support"}
+      - {source_name: "LensTip", item_type: "review", canonical_url: "https://www.lenstip.com/lenses_reviews.html", title: "LensTip review index reference for Canon RF 24-70mm F2.8 L IS USM", citation_label: "LensTip metadata"}
+      - {source_name: "Adorama", item_type: "price_page", canonical_url: "https://www.adorama.com/car2470rf.html", title: "Adorama price reference for Canon RF 24-70mm F2.8 L IS USM", citation_label: "Adorama seed price"}
+  - brand: "Canon"
+    line_name: "RF"
+    model_name: "RF 50mm F1.8 STM"
+    normalized_name: "canon rf 50mm f1 8 stm"
+    mount: "Canon RF"
+    sensor_format: "full_frame"
+    lens_type: "prime"
+    focal_length_label: "50mm"
+    max_aperture_label: "F1.8"
+    release_date: "2020-11-04"
+    status: "active"
+    primary_official_url: "https://www.usa.canon.com/shop/p/rf50mm-f1-8-stm"
+    support_url: "https://www.usa.canon.com/support/"
+    review_urls: ["https://www.lenstip.com/lenses_reviews.html"]
+    price_urls: ["https://www.bhphotovideo.com/c/product/1601517-REG/canon_rf_50mm_f_1_8_lens.html"]
+    aliases: [{text: "Canon RF nifty fifty", type: "short", locale: "en-US"}]
+    notes: "Seed/manual identity row."
+    source_items:
+      - {source_name: "Canon official product/spec", item_type: "product_page", canonical_url: "https://www.usa.canon.com/shop/p/rf50mm-f1-8-stm", title: "Canon RF 50mm F1.8 STM official product page", citation_label: "Canon official specs"}
+      - {source_name: "Canon support/firmware", item_type: "support_page", canonical_url: "https://www.usa.canon.com/support/", title: "Canon RF support reference", citation_label: "Canon support"}
+      - {source_name: "LensTip", item_type: "review", canonical_url: "https://www.lenstip.com/lenses_reviews.html#canon-rf-50", title: "LensTip review index reference for Canon RF 50mm F1.8 STM", citation_label: "LensTip metadata"}
+      - {source_name: "B&H", item_type: "price_page", canonical_url: "https://www.bhphotovideo.com/c/product/1601517-REG/canon_rf_50mm_f_1_8_lens.html", title: "B&H price reference for Canon RF 50mm F1.8 STM", citation_label: "B&H seed price"}
+  - brand: "Nikon"
+    line_name: "S-Line"
+    model_name: "NIKKOR Z 24-70mm f/2.8 S"
+    normalized_name: "nikon nikkor z 24 70mm f2 8 s"
+    mount: "Nikon Z"
+    sensor_format: "full_frame"
+    lens_type: "zoom"
+    focal_length_label: "24-70mm"
+    max_aperture_label: "f/2.8"
+    release_date: "2019-02-14"
+    status: "active"
+    primary_official_url: "https://www.nikonusa.com/p/nikkor-z-24-70mm-f28-s/20089"
+    support_url: "https://downloadcenter.nikonimglib.com/"
+    review_urls: ["https://opticallimits.com/"]
+    price_urls: ["https://www.bhphotovideo.com/"]
+    aliases: [{text: "Z 24-70 2.8 S", type: "short", locale: "en-US"}]
+    notes: "Seed/manual identity row."
+    source_items:
+      - {source_name: "Nikon official product/spec", item_type: "product_page", canonical_url: "https://www.nikonusa.com/p/nikkor-z-24-70mm-f28-s/20089", title: "Nikon NIKKOR Z 24-70mm f/2.8 S official product page", citation_label: "Nikon official specs"}
+      - {source_name: "Nikon Download Center", item_type: "support_page", canonical_url: "https://downloadcenter.nikonimglib.com/", title: "Nikon Download Center support reference", citation_label: "Nikon Download Center"}
+      - {source_name: "OpticalLimits", item_type: "review", canonical_url: "https://opticallimits.com/", title: "OpticalLimits reference for Nikon Z 24-70mm f/2.8 S", citation_label: "OpticalLimits metadata"}
+      - {source_name: "B&H", item_type: "price_page", canonical_url: "https://www.bhphotovideo.com/c/search?q=Nikon%20Z%2024-70mm%20f%2F2.8%20S", title: "B&H price reference for Nikon Z 24-70mm f/2.8 S", citation_label: "B&H seed price"}
+  - brand: "Nikon"
+    line_name: "S-Line"
+    model_name: "NIKKOR Z 50mm f/1.8 S"
+    normalized_name: "nikon nikkor z 50mm f1 8 s"
+    mount: "Nikon Z"
+    sensor_format: "full_frame"
+    lens_type: "prime"
+    focal_length_label: "50mm"
+    max_aperture_label: "f/1.8"
+    release_date: "2018-08-23"
+    status: "active"
+    primary_official_url: "https://www.nikonusa.com/en/nikon-products/product/mirrorless-lenses/nikkor-z-50mm-f%2F1.8-s.html"
+    support_url: "https://downloadcenter.nikonimglib.com/en/products/503/NIKKOR_Z_50mm_f_18_S.html"
+    review_urls: ["https://opticallimits.com/"]
+    price_urls: ["https://www.bhphotovideo.com/"]
+    aliases: [{text: "Z 50 1.8 S", type: "short", locale: "en-US"}]
+    notes: "Seed/manual identity row."
+    source_items:
+      - {source_name: "Nikon official product/spec", item_type: "product_page", canonical_url: "https://www.nikonusa.com/en/nikon-products/product/mirrorless-lenses/nikkor-z-50mm-f%2F1.8-s.html", title: "Nikon NIKKOR Z 50mm f/1.8 S official product page", citation_label: "Nikon official specs"}
+      - {source_name: "Nikon Download Center", item_type: "support_page", canonical_url: "https://downloadcenter.nikonimglib.com/en/products/503/NIKKOR_Z_50mm_f_18_S.html", title: "Nikon Z 50mm f/1.8 S Download Center", citation_label: "Nikon Download Center"}
+      - {source_name: "OpticalLimits", item_type: "review", canonical_url: "https://opticallimits.com/", title: "OpticalLimits reference for Nikon Z 50mm f/1.8 S", citation_label: "OpticalLimits metadata"}
+      - {source_name: "B&H", item_type: "price_page", canonical_url: "https://www.bhphotovideo.com/c/search?q=Nikon%20Z%2050mm%20f%2F1.8%20S", title: "B&H price reference for Nikon Z 50mm f/1.8 S", citation_label: "B&H seed price"}
+  - brand: "Fujifilm"
+    line_name: "XF"
+    model_name: "XF16-55mmF2.8 R LM WR II"
+    normalized_name: "fujifilm xf16 55mmf2 8 r lm wr ii"
+    mount: "Fujifilm X"
+    sensor_format: "aps_c"
+    lens_type: "zoom"
+    focal_length_label: "16-55mm"
+    max_aperture_label: "F2.8"
+    release_date: "2024-10-14"
+    status: "active"
+    primary_official_url: "https://www.fujifilm-x.com/en-us/products/lenses/xf16-55mmf28-r-lm-wr-ii/"
+    support_url: "https://www.fujifilm-x.com/global/support/download/firmware/lenses/"
+    review_urls: ["https://www.dpreview.com/products/fujifilm/lenses"]
+    price_urls: ["https://www.bhphotovideo.com/"]
+    aliases: [{text: "XF 16-55 II", type: "short", locale: "en-US"}]
+    notes: "Seed/manual identity row."
+    source_items:
+      - {source_name: "Fujifilm official product/spec", item_type: "product_page", canonical_url: "https://www.fujifilm-x.com/en-us/products/lenses/xf16-55mmf28-r-lm-wr-ii/", title: "Fujifilm XF16-55mmF2.8 R LM WR II official product page", citation_label: "Fujifilm official specs"}
+      - {source_name: "Fujifilm firmware/support", item_type: "support_page", canonical_url: "https://www.fujifilm-x.com/global/support/download/firmware/lenses/", title: "Fujifilm lens firmware support reference", citation_label: "Fujifilm support"}
+      - {source_name: "DPReview", item_type: "review", canonical_url: "https://www.dpreview.com/products/fujifilm/lenses", title: "DPReview Fujifilm lens reference", citation_label: "DPReview metadata"}
+      - {source_name: "B&H", item_type: "price_page", canonical_url: "https://www.bhphotovideo.com/c/search?q=Fujifilm%20XF16-55mmF2.8%20R%20LM%20WR%20II", title: "B&H price reference for Fujifilm XF16-55mmF2.8 II", citation_label: "B&H seed price"}
+  - brand: "Fujifilm"
+    line_name: "XF"
+    model_name: "XF33mmF1.4 R LM WR"
+    normalized_name: "fujifilm xf33mmf1 4 r lm wr"
+    mount: "Fujifilm X"
+    sensor_format: "aps_c"
+    lens_type: "prime"
+    focal_length_label: "33mm"
+    max_aperture_label: "F1.4"
+    release_date: "2021-09-02"
+    status: "active"
+    primary_official_url: "https://www.fujifilm-x.com/en-us/products/lenses/xf33mmf14-r-lm-wr/"
+    support_url: "https://www.fujifilm-x.com/global/support/download/firmware/lenses/"
+    review_urls: ["https://www.dpreview.com/products/fujifilm/lenses"]
+    price_urls: ["https://www.bhphotovideo.com/"]
+    aliases: [{text: "XF 33 1.4", type: "short", locale: "en-US"}]
+    notes: "Seed/manual identity row."
+    source_items:
+      - {source_name: "Fujifilm official product/spec", item_type: "product_page", canonical_url: "https://www.fujifilm-x.com/en-us/products/lenses/xf33mmf14-r-lm-wr/", title: "Fujifilm XF33mmF1.4 R LM WR official product page", citation_label: "Fujifilm official specs"}
+      - {source_name: "Fujifilm firmware/support", item_type: "support_page", canonical_url: "https://www.fujifilm-x.com/global/support/download/firmware/lenses/", title: "Fujifilm lens firmware support reference", citation_label: "Fujifilm support"}
+      - {source_name: "DPReview", item_type: "review", canonical_url: "https://www.dpreview.com/products/fujifilm/lenses", title: "DPReview Fujifilm lens reference", citation_label: "DPReview metadata"}
+      - {source_name: "B&H", item_type: "price_page", canonical_url: "https://www.bhphotovideo.com/c/search?q=Fujifilm%20XF33mmF1.4%20R%20LM%20WR", title: "B&H price reference for Fujifilm XF33mmF1.4", citation_label: "B&H seed price"}
+  - brand: "Sigma"
+    line_name: "Art"
+    model_name: "24-70mm F2.8 DG DN II | Art"
+    normalized_name: "sigma 24 70mm f2 8 dg dn ii art"
+    mount: "L-Mount / Sony E"
+    sensor_format: "full_frame"
+    lens_type: "zoom"
+    focal_length_label: "24-70mm"
+    max_aperture_label: "F2.8"
+    release_date: "2024-05-16"
+    status: "active"
+    primary_official_url: "https://www.sigma-global.com/en/lenses/a024_24_70_28_ii/"
+    support_url: "https://www.sigma-global.com/en/news/"
+    review_urls: ["https://opticallimits.com/"]
+    price_urls: ["https://www.bhphotovideo.com/"]
+    aliases: [{text: "Sigma 24-70 Art II", type: "short", locale: "en-US"}]
+    notes: "Seed/manual identity row."
+    source_items:
+      - {source_name: "Sigma official product/spec", item_type: "product_page", canonical_url: "https://www.sigma-global.com/en/lenses/a024_24_70_28_ii/", title: "Sigma 24-70mm F2.8 DG DN II Art official product page", citation_label: "Sigma official specs"}
+      - {source_name: "Sigma support/news", item_type: "support_page", canonical_url: "https://www.sigma-global.com/en/news/", title: "Sigma support/news reference", citation_label: "Sigma support"}
+      - {source_name: "OpticalLimits", item_type: "review", canonical_url: "https://opticallimits.com/", title: "OpticalLimits reference for Sigma 24-70mm F2.8 DG DN II", citation_label: "OpticalLimits metadata"}
+      - {source_name: "B&H", item_type: "price_page", canonical_url: "https://www.bhphotovideo.com/c/search?q=Sigma%2024-70mm%20F2.8%20DG%20DN%20II%20Art", title: "B&H price reference for Sigma 24-70mm F2.8 DG DN II", citation_label: "B&H seed price"}
+  - brand: "Sigma"
+    line_name: "Contemporary"
+    model_name: "56mm F1.4 DC DN | Contemporary"
+    normalized_name: "sigma 56mm f1 4 dc dn contemporary"
+    mount: "Sony E / Fujifilm X / Canon RF-S / L-Mount / MFT"
+    sensor_format: "aps_c"
+    lens_type: "prime"
+    focal_length_label: "56mm"
+    max_aperture_label: "F1.4"
+    release_date: "2018-09-25"
+    status: "active"
+    primary_official_url: "https://www.sigma-global.com/en/lenses/c018_56_14/"
+    support_url: "https://www.sigma-global.com/en/news/"
+    review_urls: ["https://opticallimits.com/"]
+    price_urls: ["https://www.bhphotovideo.com/"]
+    aliases: [{text: "Sigma 56 1.4", type: "short", locale: "en-US"}]
+    notes: "Seed/manual identity row."
+    source_items:
+      - {source_name: "Sigma official product/spec", item_type: "product_page", canonical_url: "https://www.sigma-global.com/en/lenses/c018_56_14/", title: "Sigma 56mm F1.4 DC DN Contemporary official product page", citation_label: "Sigma official specs"}
+      - {source_name: "Sigma support/news", item_type: "support_page", canonical_url: "https://www.sigma-global.com/en/news/", title: "Sigma support/news reference", citation_label: "Sigma support"}
+      - {source_name: "OpticalLimits", item_type: "review", canonical_url: "https://opticallimits.com/", title: "OpticalLimits reference for Sigma 56mm F1.4 DC DN", citation_label: "OpticalLimits metadata"}
+      - {source_name: "B&H", item_type: "price_page", canonical_url: "https://www.bhphotovideo.com/c/search?q=Sigma%2056mm%20F1.4%20DC%20DN", title: "B&H price reference for Sigma 56mm F1.4 DC DN", citation_label: "B&H seed price"}
+  - brand: "Tamron"
+    line_name: "Di III"
+    model_name: "28-75mm F/2.8 Di III VXD G2"
+    normalized_name: "tamron 28 75mm f2 8 di iii vxd g2"
+    mount: "Sony E / Nikon Z"
+    sensor_format: "full_frame"
+    lens_type: "zoom"
+    focal_length_label: "28-75mm"
+    max_aperture_label: "F/2.8"
+    release_date: "2021-08-05"
+    status: "active"
+    primary_official_url: "https://www.tamron.com/global/consumer/lenses/a063/"
+    support_url: "https://www.tamron.com/global/consumer/support/download/firmware/"
+    review_urls: ["https://www.dpreview.com/products/tamron/lenses"]
+    price_urls: ["https://www.bhphotovideo.com/"]
+    aliases: [{text: "Tamron A063", type: "sku", locale: "en-US"}]
+    notes: "Seed/manual identity row."
+    source_items:
+      - {source_name: "Tamron official product/spec", item_type: "product_page", canonical_url: "https://www.tamron.com/global/consumer/lenses/a063/", title: "Tamron 28-75mm F/2.8 Di III VXD G2 official product page", citation_label: "Tamron official specs"}
+      - {source_name: "Tamron firmware/support", item_type: "support_page", canonical_url: "https://www.tamron.com/global/consumer/support/download/firmware/", title: "Tamron firmware support reference", citation_label: "Tamron support"}
+      - {source_name: "DPReview", item_type: "review", canonical_url: "https://www.dpreview.com/products/tamron/lenses", title: "DPReview Tamron lens reference", citation_label: "DPReview metadata"}
+      - {source_name: "B&H", item_type: "price_page", canonical_url: "https://www.bhphotovideo.com/c/search?q=Tamron%2028-75mm%20F%2F2.8%20Di%20III%20VXD%20G2", title: "B&H price reference for Tamron 28-75mm G2", citation_label: "B&H seed price"}
+  - brand: "Tamron"
+    line_name: "Di III"
+    model_name: "17-50mm F/4 Di III VXD"
+    normalized_name: "tamron 17 50mm f4 di iii vxd"
+    mount: "Sony E"
+    sensor_format: "full_frame"
+    lens_type: "zoom"
+    focal_length_label: "17-50mm"
+    max_aperture_label: "F/4"
+    release_date: "2023-08-24"
+    status: "active"
+    primary_official_url: "https://www.tamron.com/global/consumer/lenses/a068/"
+    support_url: "https://www.tamron.com/global/consumer/support/download/firmware/"
+    review_urls: ["https://www.dpreview.com/products/tamron/lenses"]
+    price_urls: ["https://www.bhphotovideo.com/"]
+    aliases: [{text: "Tamron A068", type: "sku", locale: "en-US"}]
+    notes: "Seed/manual identity row."
+    source_items:
+      - {source_name: "Tamron official product/spec", item_type: "product_page", canonical_url: "https://www.tamron.com/global/consumer/lenses/a068/", title: "Tamron 17-50mm F/4 Di III VXD official product page", citation_label: "Tamron official specs"}
+      - {source_name: "Tamron firmware/support", item_type: "support_page", canonical_url: "https://www.tamron.com/global/consumer/support/download/firmware/", title: "Tamron firmware support reference", citation_label: "Tamron support"}
+      - {source_name: "DPReview", item_type: "review", canonical_url: "https://www.dpreview.com/products/tamron/lenses#a068", title: "DPReview Tamron lens reference", citation_label: "DPReview metadata"}
+      - {source_name: "B&H", item_type: "price_page", canonical_url: "https://www.bhphotovideo.com/c/search?q=Tamron%2017-50mm%20F%2F4%20Di%20III%20VXD", title: "B&H price reference for Tamron 17-50mm F/4", citation_label: "B&H seed price"}
+  - brand: "Panasonic"
+    line_name: "LUMIX S PRO"
+    model_name: "LUMIX S PRO 24-70mm F2.8"
+    normalized_name: "panasonic lumix s pro 24 70mm f2 8"
+    mount: "L-Mount"
+    sensor_format: "full_frame"
+    lens_type: "zoom"
+    focal_length_label: "24-70mm"
+    max_aperture_label: "F2.8"
+    release_date: "2019-08-27"
+    status: "active"
+    primary_official_url: "https://help.na.panasonic.com/answers/features-and-specifications-lumix-lens-model-s-e2470/"
+    support_url: "https://help.na.panasonic.com/"
+    review_urls: ["https://www.lenstip.com/lenses_reviews.html"]
+    price_urls: ["https://www.bhphotovideo.com/"]
+    aliases: [{text: "S-E2470", type: "sku", locale: "en-US"}]
+    notes: "Seed/manual identity row."
+    source_items:
+      - {source_name: "Panasonic official product/spec", item_type: "product_page", canonical_url: "https://help.na.panasonic.com/answers/features-and-specifications-lumix-lens-model-s-e2470/", title: "Panasonic LUMIX S PRO 24-70mm F2.8 official spec page", citation_label: "Panasonic official specs"}
+      - {source_name: "Panasonic support/firmware", item_type: "support_page", canonical_url: "https://help.na.panasonic.com/", title: "Panasonic support reference", citation_label: "Panasonic support"}
+      - {source_name: "LensTip", item_type: "review", canonical_url: "https://www.lenstip.com/lenses_reviews.html#panasonic-24-70", title: "LensTip reference for Panasonic LUMIX S PRO 24-70mm", citation_label: "LensTip metadata"}
+      - {source_name: "B&H", item_type: "price_page", canonical_url: "https://www.bhphotovideo.com/c/search?q=Panasonic%20LUMIX%20S%20PRO%2024-70mm%20F2.8", title: "B&H price reference for Panasonic LUMIX S PRO 24-70", citation_label: "B&H seed price"}
+  - brand: "Panasonic"
+    line_name: "LUMIX S"
+    model_name: "LUMIX S 50mm F1.8"
+    normalized_name: "panasonic lumix s 50mm f1 8"
+    mount: "L-Mount"
+    sensor_format: "full_frame"
+    lens_type: "prime"
+    focal_length_label: "50mm"
+    max_aperture_label: "F1.8"
+    release_date: "2021-06-01"
+    status: "active"
+    primary_official_url: "https://help.na.panasonic.com/answers/features-and-specifications-lumix-lens-model-s-s50/"
+    support_url: "https://help.na.panasonic.com/answers/s-s50-firmware-updates-improvements/"
+    review_urls: ["https://www.lenstip.com/lenses_reviews.html"]
+    price_urls: ["https://www.bhphotovideo.com/"]
+    aliases: [{text: "S-S50", type: "sku", locale: "en-US"}]
+    notes: "Seed/manual identity row."
+    source_items:
+      - {source_name: "Panasonic official product/spec", item_type: "product_page", canonical_url: "https://help.na.panasonic.com/answers/features-and-specifications-lumix-lens-model-s-s50/", title: "Panasonic LUMIX S 50mm F1.8 official spec page", citation_label: "Panasonic official specs"}
+      - {source_name: "Panasonic support/firmware", item_type: "support_page", canonical_url: "https://help.na.panasonic.com/answers/s-s50-firmware-updates-improvements/", title: "Panasonic S-S50 firmware support", citation_label: "Panasonic support"}
+      - {source_name: "LensTip", item_type: "review", canonical_url: "https://www.lenstip.com/lenses_reviews.html#panasonic-s50", title: "LensTip reference for Panasonic LUMIX S 50mm F1.8", citation_label: "LensTip metadata"}
+      - {source_name: "B&H", item_type: "price_page", canonical_url: "https://www.bhphotovideo.com/c/search?q=Panasonic%20LUMIX%20S%2050mm%20F1.8", title: "B&H price reference for Panasonic LUMIX S 50mm", citation_label: "B&H seed price"}
+  - brand: "Leica"
+    line_name: "Summicron-SL"
+    model_name: "Summicron-SL 35 f/2 ASPH."
+    normalized_name: "leica summicron sl 35 f2 asph"
+    mount: "L-Mount"
+    sensor_format: "full_frame"
+    lens_type: "prime"
+    focal_length_label: "35mm"
+    max_aperture_label: "f/2"
+    release_date:
+    status: "active"
+    primary_official_url: "https://leica-camera.com/en-US/photography/lenses/sl/summicron-sl-35mm-f2-asph"
+    support_url: "https://leica-camera.com/en-US/downloads"
+    review_urls: ["https://www.dpreview.com/products/leica/lenses"]
+    price_urls: ["https://www.bhphotovideo.com/"]
+    aliases: [{text: "Leica 35 Summicron-SL", type: "short", locale: "en-US"}]
+    notes: "Seed/manual identity row."
+    source_items:
+      - {source_name: "Leica official product/spec", item_type: "product_page", canonical_url: "https://leica-camera.com/en-US/photography/lenses/sl/summicron-sl-35mm-f2-asph", title: "Leica Summicron-SL 35 f/2 ASPH official product page", citation_label: "Leica official specs"}
+      - {source_name: "Leica downloads/support", item_type: "support_page", canonical_url: "https://leica-camera.com/en-US/downloads", title: "Leica downloads/support reference", citation_label: "Leica support"}
+      - {source_name: "DPReview", item_type: "review", canonical_url: "https://www.dpreview.com/products/leica/lenses", title: "DPReview Leica lens reference", citation_label: "DPReview metadata"}
+      - {source_name: "B&H", item_type: "price_page", canonical_url: "https://www.bhphotovideo.com/c/search?q=Leica%20Summicron-SL%2035%20f%2F2%20ASPH", title: "B&H price reference for Leica Summicron-SL 35", citation_label: "B&H seed price"}
+  - brand: "Leica"
+    line_name: "APO-Summicron-SL"
+    model_name: "APO-Summicron-SL 35 f/2 ASPH."
+    normalized_name: "leica apo summicron sl 35 f2 asph"
+    mount: "L-Mount"
+    sensor_format: "full_frame"
+    lens_type: "prime"
+    focal_length_label: "35mm"
+    max_aperture_label: "f/2"
+    release_date:
+    status: "active"
+    primary_official_url: "https://leica-camera.com/en-US/photography/lenses/sl/apo-summicron-sl-35mm-f2-asph"
+    support_url: "https://leica-camera.com/en-US/downloads"
+    review_urls: ["https://www.dpreview.com/products/leica/lenses"]
+    price_urls: ["https://www.bhphotovideo.com/"]
+    aliases: [{text: "Leica APO 35 Summicron-SL", type: "short", locale: "en-US"}]
+    notes: "Seed/manual identity row."
+    source_items:
+      - {source_name: "Leica official product/spec", item_type: "product_page", canonical_url: "https://leica-camera.com/en-US/photography/lenses/sl/apo-summicron-sl-35mm-f2-asph", title: "Leica APO-Summicron-SL 35 f/2 ASPH official product page", citation_label: "Leica official specs"}
+      - {source_name: "Leica downloads/support", item_type: "support_page", canonical_url: "https://leica-camera.com/en-US/downloads", title: "Leica downloads/support reference", citation_label: "Leica support"}
+      - {source_name: "DPReview", item_type: "review", canonical_url: "https://www.dpreview.com/products/leica/lenses#apo35", title: "DPReview Leica lens reference", citation_label: "DPReview metadata"}
+      - {source_name: "B&H", item_type: "price_page", canonical_url: "https://www.bhphotovideo.com/c/search?q=Leica%20APO-Summicron-SL%2035%20f%2F2%20ASPH", title: "B&H price reference for Leica APO-Summicron-SL 35", citation_label: "B&H seed price"}

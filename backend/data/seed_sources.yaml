@@ -1,0 +1,1082 @@
+sources:
+  - source_name: "Sony official product/spec"
+    source_type: "official_brand_specs"
+    organization_name: "Sony"
+    base_url: "https://www.sony.com/"
+    language: "en"
+    region: "global"
+    login_required: false
+    source_risk_level: "low"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Official specification facts only; no marketing copy or images stored."
+    policy: &official_policy
+      policy_version: "v1"
+      policy_status: "approved"
+      collection_mode: "collect_facts"
+      robots_result: "Seed policy placeholder; formal review required before live extractor."
+      tos_result: "Seed policy placeholder; formal review required before live extractor."
+      allowed_fields: ["metadata", "link", "facts", "summary", "price", "brand", "model", "mount", "sensor_format", "focal_length", "aperture", "weight", "weather_sealing", "stabilization"]
+      blocked_fields: ["raw_html", "full_text", "user_content", "pii", "images"]
+      store_raw_html: false
+      store_full_text: false
+      store_user_content: false
+      pii_allowed: false
+      max_requests_per_hour: 60
+      min_interval_seconds: 5
+      reviewer: "seed"
+      review_notes: "Approved for seed/manual facts. Live collection still requires source-specific review."
+      effective_from: "2026-05-01"
+      effective_to:
+  - source_name: "Canon official product/spec"
+    source_type: "official_brand_specs"
+    organization_name: "Canon"
+    base_url: "https://www.usa.canon.com/"
+    language: "en"
+    region: "US"
+    login_required: false
+    source_risk_level: "low"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Official product/spec facts only."
+    policy: *official_policy
+  - source_name: "Nikon official product/spec"
+    source_type: "official_brand_specs"
+    organization_name: "Nikon"
+    base_url: "https://www.nikonusa.com/"
+    language: "en"
+    region: "US"
+    login_required: false
+    source_risk_level: "low"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Official product/spec facts only."
+    policy: *official_policy
+  - source_name: "Fujifilm official product/spec"
+    source_type: "official_brand_specs"
+    organization_name: "Fujifilm"
+    base_url: "https://www.fujifilm-x.com/"
+    language: "en"
+    region: "global"
+    login_required: false
+    source_risk_level: "low"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Official product/spec facts only."
+    policy: *official_policy
+  - source_name: "Sigma official product/spec"
+    source_type: "official_brand_specs"
+    organization_name: "Sigma"
+    base_url: "https://www.sigma-global.com/"
+    language: "en"
+    region: "global"
+    login_required: false
+    source_risk_level: "low"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Official product/spec facts only."
+    policy: *official_policy
+  - source_name: "Tamron official product/spec"
+    source_type: "official_brand_specs"
+    organization_name: "Tamron"
+    base_url: "https://www.tamron.com/"
+    language: "en"
+    region: "global"
+    login_required: false
+    source_risk_level: "low"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Official product/spec facts only."
+    policy: *official_policy
+  - source_name: "Panasonic official product/spec"
+    source_type: "official_brand_specs"
+    organization_name: "Panasonic"
+    base_url: "https://help.na.panasonic.com/"
+    language: "en"
+    region: "US"
+    login_required: false
+    source_risk_level: "low"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Official product/spec facts only."
+    policy: *official_policy
+  - source_name: "Leica official product/spec"
+    source_type: "official_brand_specs"
+    organization_name: "Leica"
+    base_url: "https://leica-camera.com/"
+    language: "en"
+    region: "global"
+    login_required: false
+    source_risk_level: "low"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Official product/spec facts only."
+    policy: *official_policy
+  - source_name: "Sony support/firmware"
+    source_type: "official_support_firmware"
+    organization_name: "Sony"
+    base_url: "https://www.sony.com/electronics/support/"
+    language: "en"
+    region: "global"
+    login_required: false
+    source_risk_level: "low"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Official support and firmware facts only."
+    policy: *official_policy
+  - source_name: "Canon support/firmware"
+    source_type: "official_support_firmware"
+    organization_name: "Canon"
+    base_url: "https://www.usa.canon.com/support/"
+    language: "en"
+    region: "US"
+    login_required: false
+    source_risk_level: "low"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Official support and firmware facts only."
+    policy: *official_policy
+  - source_name: "Nikon Download Center"
+    source_type: "official_support_firmware"
+    organization_name: "Nikon"
+    base_url: "https://downloadcenter.nikonimglib.com/"
+    language: "en"
+    region: "global"
+    login_required: false
+    source_risk_level: "low"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Official support and firmware facts only."
+    policy: *official_policy
+  - source_name: "Fujifilm firmware/support"
+    source_type: "official_support_firmware"
+    organization_name: "Fujifilm"
+    base_url: "https://www.fujifilm-x.com/global/support/"
+    language: "en"
+    region: "global"
+    login_required: false
+    source_risk_level: "low"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Official support and firmware facts only."
+    policy: *official_policy
+  - source_name: "Sigma support/news"
+    source_type: "official_support_firmware"
+    organization_name: "Sigma"
+    base_url: "https://www.sigma-global.com/en/news/"
+    language: "en"
+    region: "global"
+    login_required: false
+    source_risk_level: "low"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Official support/news facts only."
+    policy: *official_policy
+  - source_name: "Tamron firmware/support"
+    source_type: "official_support_firmware"
+    organization_name: "Tamron"
+    base_url: "https://www.tamron.com/global/consumer/support/"
+    language: "en"
+    region: "global"
+    login_required: false
+    source_risk_level: "low"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Official support and firmware facts only."
+    policy: *official_policy
+  - source_name: "Panasonic support/firmware"
+    source_type: "official_support_firmware"
+    organization_name: "Panasonic"
+    base_url: "https://help.na.panasonic.com/"
+    language: "en"
+    region: "US"
+    login_required: false
+    source_risk_level: "low"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Official support and firmware facts only."
+    policy: *official_policy
+  - source_name: "Leica downloads/support"
+    source_type: "official_support_firmware"
+    organization_name: "Leica"
+    base_url: "https://leica-camera.com/"
+    language: "en"
+    region: "global"
+    login_required: false
+    source_risk_level: "low"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Official downloads/support facts only."
+    policy: *official_policy
+  - source_name: "DPReview"
+    source_type: "professional_reviews"
+    organization_name: "DPReview"
+    base_url: "https://www.dpreview.com/"
+    language: "en"
+    region: "global"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "summarize_only"
+    active: true
+    notes: "Metadata and our own summaries only; no full text."
+    policy: &review_policy
+      policy_version: "v1"
+      policy_status: "approved"
+      collection_mode: "summarize_only"
+      robots_result: "Seed policy placeholder; formal review required before live extractor."
+      tos_result: "Seed policy placeholder; formal review required before live extractor."
+      allowed_fields: ["metadata", "link", "summary", "review_title", "published_at", "citation"]
+      blocked_fields: ["raw_html", "full_text", "user_content", "pii", "images", "comments"]
+      store_raw_html: false
+      store_full_text: false
+      store_user_content: false
+      pii_allowed: false
+      max_requests_per_hour: 20
+      min_interval_seconds: 10
+      reviewer: "seed"
+      review_notes: "Approved for seed/manual summaries only."
+      effective_from: "2026-05-01"
+      effective_to:
+  - source_name: "OpticalLimits"
+    source_type: "professional_reviews"
+    organization_name: "OpticalLimits"
+    base_url: "https://opticallimits.com/"
+    language: "en"
+    region: "global"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "summarize_only"
+    active: true
+    notes: "Metadata and our own summaries only; no full text."
+    policy: *review_policy
+  - source_name: "LensTip"
+    source_type: "professional_reviews"
+    organization_name: "LensTip"
+    base_url: "https://www.lenstip.com/"
+    language: "en"
+    region: "global"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "summarize_only"
+    active: true
+    notes: "Metadata and our own summaries only; no user opinions."
+    policy: *review_policy
+  - source_name: "B&H"
+    source_type: "retailer_price"
+    organization_name: "B&H Photo Video"
+    base_url: "https://www.bhphotovideo.com/"
+    language: "en"
+    region: "US"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Low-frequency price facts only; no reviews or Q&A."
+    policy: &price_policy
+      policy_version: "v1"
+      policy_status: "approved"
+      collection_mode: "collect_facts"
+      robots_result: "Seed policy placeholder; formal review required before live extractor."
+      tos_result: "Seed policy placeholder; formal review required before live extractor."
+      allowed_fields: ["metadata", "link", "facts", "price", "currency", "stock_status", "condition"]
+      blocked_fields: ["raw_html", "full_text", "user_content", "pii", "reviews", "qa"]
+      store_raw_html: false
+      store_full_text: false
+      store_user_content: false
+      pii_allowed: false
+      max_requests_per_hour: 12
+      min_interval_seconds: 30
+      reviewer: "seed"
+      review_notes: "Approved for seed/manual price snapshots only."
+      effective_from: "2026-05-01"
+      effective_to:
+  - source_name: "Adorama"
+    source_type: "retailer_price"
+    organization_name: "Adorama"
+    base_url: "https://www.adorama.com/"
+    language: "en"
+    region: "US"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Low-frequency price facts only; no reviews or Q&A."
+    policy: *price_policy
+  - source_name: "Idealo"
+    source_type: "price_aggregator"
+    organization_name: "Idealo"
+    base_url: "https://www.idealo.co.uk/"
+    language: "en"
+    region: "UK"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Low-frequency price facts only."
+    policy: *price_policy
+  - source_name: "The Digital Picture"
+    source_type: "professional_reviews"
+    organization_name: "The Digital Picture"
+    base_url: "https://www.the-digital-picture.com/"
+    language: "en"
+    region: "global"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "summarize_only"
+    active: true
+    notes: "Professional camera and lens review site. Store metadata and LensRate-authored summaries only."
+    policy: *review_policy
+  - source_name: "PetaPixel Reviews"
+    source_type: "professional_reviews"
+    organization_name: "PetaPixel"
+    base_url: "https://petapixel.com/reviews/"
+    language: "en"
+    region: "global"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "summarize_only"
+    active: true
+    notes: "Camera, lens, and accessory reviews. Store metadata and LensRate-authored summaries only."
+    policy: *review_policy
+  - source_name: "ePHOTOzine Reviews"
+    source_type: "professional_reviews"
+    organization_name: "ePHOTOzine"
+    base_url: "https://www.ephotozine.com/reviews"
+    language: "en"
+    region: "UK"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "summarize_only"
+    active: true
+    notes: "Review media with camera/lens reviews and forums. Review articles only; no forum or photo-gallery ingestion."
+    policy: *review_policy
+  - source_name: "Photography Blog Reviews"
+    source_type: "professional_reviews"
+    organization_name: "Photography Blog"
+    base_url: "https://www.photographyblog.com/reviews"
+    language: "en"
+    region: "global"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "summarize_only"
+    active: true
+    notes: "Camera and lens reviews with ratings/conclusions. Store metadata and own summaries only."
+    policy: *review_policy
+  - source_name: "Amateur Photographer Reviews"
+    source_type: "professional_reviews"
+    organization_name: "Amateur Photographer"
+    base_url: "https://amateurphotographer.com/reviews/"
+    language: "en"
+    region: "UK"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "summarize_only"
+    active: true
+    notes: "Magazine-style camera/lens reviews. Store rating metadata and own summaries only."
+    policy: *review_policy
+  - source_name: "TechRadar Camera Reviews"
+    source_type: "professional_reviews"
+    organization_name: "TechRadar"
+    base_url: "https://www.techradar.com/cameras"
+    language: "en"
+    region: "global"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "summarize_only"
+    active: true
+    notes: "Mainstream camera/lens review media. Store metadata and own summaries only."
+    policy: *review_policy
+  - source_name: "Digital Camera World Reviews"
+    source_type: "professional_reviews"
+    organization_name: "Digital Camera World"
+    base_url: "https://www.digitalcameraworld.com/reviews"
+    language: "en"
+    region: "global"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "summarize_only"
+    active: true
+    notes: "Camera and lens reviews/news. Store metadata and own summaries only."
+    policy: *review_policy
+  - source_name: "Xitek / 色影无忌 forums"
+    source_type: "community_forum"
+    organization_name: "色影无忌"
+    base_url: "https://www.xitek.com.cn/"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "high"
+    default_usage_mode: "link_only"
+    active: true
+    notes: "High-risk Chinese photography forum. Future use only as policy-reviewed links/topic summaries; no full text, no comments, no user profiles."
+    policy: &community_draft_policy
+      policy_version: "v1"
+      policy_status: "draft"
+      collection_mode: "link_only"
+      robots_result: "Not approved for automated collection. Requires legal/product review before any extractor."
+      tos_result: "Not approved for automated collection. Requires legal/product review before any extractor."
+      allowed_fields: ["metadata", "link", "topic_label", "aggregate_summary"]
+      blocked_fields: ["raw_html", "full_text", "comments", "user_content", "pii", "avatar", "images", "private_profile"]
+      store_raw_html: false
+      store_full_text: false
+      store_user_content: false
+      pii_allowed: false
+      max_requests_per_hour: 0
+      min_interval_seconds:
+      reviewer: "seed"
+      review_notes: "Planned only. Do not run automated scraping in current build."
+      effective_from: "2026-05-01"
+      effective_to:
+  - source_name: "DPReview Forums"
+    source_type: "community_forum"
+    organization_name: "DPReview"
+    base_url: "https://www.dpreview.com/forums"
+    language: "en"
+    region: "global"
+    login_required: false
+    source_risk_level: "high"
+    default_usage_mode: "link_only"
+    active: true
+    notes: "Forum discussions are useful for future topic signals, but current build must not store posts/comments/user data."
+    policy: *community_draft_policy
+  - source_name: "ePHOTOzine Forums"
+    source_type: "community_forum"
+    organization_name: "ePHOTOzine"
+    base_url: "https://www.ephotozine.com/forums"
+    language: "en"
+    region: "UK"
+    login_required: false
+    source_risk_level: "high"
+    default_usage_mode: "link_only"
+    active: true
+    notes: "Forum/photo community content. Planned links/topic summaries only after policy review."
+    policy: *community_draft_policy
+  - source_name: "MPB"
+    source_type: "retailer_price"
+    organization_name: "MPB"
+    base_url: "https://www.mpb.com/"
+    language: "en"
+    region: "global"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Used gear pricing/availability candidate. Price facts only; no seller/user identity."
+    policy: *price_policy
+  - source_name: "KEH"
+    source_type: "retailer_price"
+    organization_name: "KEH"
+    base_url: "https://www.keh.com/"
+    language: "en"
+    region: "US"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Used gear pricing/availability candidate. Price facts only; no seller/user identity."
+    policy: *price_policy
+  - source_name: "Wex Photo Video"
+    source_type: "retailer_price"
+    organization_name: "Wex Photo Video"
+    base_url: "https://www.wexphotovideo.com/"
+    language: "en"
+    region: "UK"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Retail price/rating candidate. Current policy allows price facts only."
+    policy: *price_policy
+  - source_name: "Sony China official product/spec"
+    source_type: "official_brand_specs"
+    organization_name: "Sony China"
+    base_url: "https://www.sony.com.cn/"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "low"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Chinese official product/spec facts for cameras and lenses. No marketing copy or images stored."
+    policy: *official_policy
+  - source_name: "Canon China official product/spec"
+    source_type: "official_brand_specs"
+    organization_name: "Canon China"
+    base_url: "https://www.canon.com.cn/"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "low"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Chinese official EOS/RF product and lens lineup facts only."
+    policy: *official_policy
+  - source_name: "Nikon China official product/spec"
+    source_type: "official_brand_specs"
+    organization_name: "Nikon China"
+    base_url: "https://www.cn.nikon.com/"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "low"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Chinese official camera/lens product and support facts only."
+    policy: *official_policy
+  - source_name: "Fujifilm X China official product/spec"
+    source_type: "official_brand_specs"
+    organization_name: "Fujifilm X China"
+    base_url: "https://www.fujifilm-x.com/zh-cn/"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "low"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Chinese official X/GFX camera and lens facts only."
+    policy: *official_policy
+  - source_name: "Sigma China official product/spec"
+    source_type: "official_brand_specs"
+    organization_name: "Sigma China"
+    base_url: "http://www.sigma-photo.com.cn/"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "low"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Chinese official Sigma product/spec facts only."
+    policy: *official_policy
+  - source_name: "Tamron China official product/spec"
+    source_type: "official_brand_specs"
+    organization_name: "Tamron China"
+    base_url: "https://www.tamron.com.cn/"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "low"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Chinese official Tamron product, support, and purchase-navigation facts only."
+    policy: *official_policy
+  - source_name: "Panasonic China official product/spec"
+    source_type: "official_brand_specs"
+    organization_name: "Panasonic China"
+    base_url: "https://consumer.panasonic.cn/"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "low"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Chinese official camera/lens facts only where public pages are available."
+    policy: *official_policy
+  - source_name: "Leica China official product/spec"
+    source_type: "official_brand_specs"
+    organization_name: "Leica China"
+    base_url: "https://leica-camera.com/zh-Hans-CN"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "low"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Chinese official Leica camera/lens facts only."
+    policy: *official_policy
+  - source_name: "Fengniao / 蜂鸟网 reviews"
+    source_type: "professional_reviews"
+    organization_name: "蜂鸟网"
+    base_url: "https://www.fengniao.com/"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "summarize_only"
+    active: true
+    notes: "Chinese photography portal. Use editorial/review metadata and LensRate-authored summaries only; forums remain separate high-risk sources."
+    policy: *review_policy
+  - source_name: "Xitek / 色影无忌 editorial reviews"
+    source_type: "professional_reviews"
+    organization_name: "色影无忌"
+    base_url: "https://www.xitek.com.cn/"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "summarize_only"
+    active: true
+    notes: "Chinese photography portal/editorial layer. Do not ingest forum posts or comments through this source."
+    policy: *review_policy
+  - source_name: "ZOL Digital Imaging Reviews"
+    source_type: "professional_reviews"
+    organization_name: "中关村在线"
+    base_url: "https://dc.zol.com.cn/"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "summarize_only"
+    active: true
+    notes: "Chinese camera/lens reviews and product coverage. Store metadata and own summaries only; forums/comments blocked."
+    policy: *review_policy
+  - source_name: "ZOL Lens Database"
+    source_type: "public_lens_database"
+    organization_name: "中关村在线"
+    base_url: "https://lens.zol.com.cn/"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "collect_metadata_only"
+    active: true
+    notes: "Chinese lens index and price/product metadata candidate. Forum and user comments are blocked."
+    policy: *review_policy
+  - source_name: "PConline Digital Camera Reviews"
+    source_type: "professional_reviews"
+    organization_name: "太平洋电脑网"
+    base_url: "https://dc.pconline.com.cn/"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "summarize_only"
+    active: true
+    notes: "Chinese camera/lens reviews and market coverage. Store metadata and own summaries only."
+    policy: *review_policy
+  - source_name: "NPhoto / 新摄影 reviews"
+    source_type: "professional_reviews"
+    organization_name: "新摄影"
+    base_url: "https://www.nphoto.net/"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "summarize_only"
+    active: true
+    notes: "Chinese photography news/reviews. Store metadata and own summaries only; comment counts may be metadata but comment text is blocked."
+    policy: *review_policy
+  - source_name: "iRentals / 兰拓相机评测"
+    source_type: "professional_reviews"
+    organization_name: "兰拓"
+    base_url: "https://www.irentals.tech/"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "summarize_only"
+    active: true
+    notes: "Chinese rental/test lab and content community. Use lab/review metadata and own summaries only; rental user data blocked."
+    policy: *review_policy
+  - source_name: "Waterimg / 水映菲林 lens reviews"
+    source_type: "professional_reviews"
+    organization_name: "水映菲林"
+    base_url: "https://www.waterimg.com/"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "summarize_only"
+    active: true
+    notes: "Chinese lens review and recommendation site. Store metadata and own summaries only."
+    policy: *review_policy
+  - source_name: "DXOMARK China lens database"
+    source_type: "public_lens_database"
+    organization_name: "DXOMARK"
+    base_url: "https://www.dxomark.cn/lenses/"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "collect_metadata_only"
+    active: true
+    notes: "Chinese lens database/test result portal. Store metadata and derived score references only; no page text or images."
+    policy: *review_policy
+  - source_name: "Fengniao / 蜂鸟网 forums"
+    source_type: "community_forum"
+    organization_name: "蜂鸟网"
+    base_url: "https://bbs.fengniao.com/"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "high"
+    default_usage_mode: "link_only"
+    active: true
+    notes: "Chinese photography forum. Planned topic/link metadata only after review; no post text, no comments, no user data."
+    policy: *community_draft_policy
+  - source_name: "Chiphell photography community"
+    source_type: "community_forum"
+    organization_name: "Chiphell"
+    base_url: "https://www.chiphell.com/"
+    language: "zh"
+    region: "CN"
+    login_required: true
+    source_risk_level: "high"
+    default_usage_mode: "link_only"
+    active: true
+    notes: "Chinese enthusiast hardware/photo community. High risk due login/user content; no collection until explicit approval."
+    policy: *community_draft_policy
+  - source_name: "Mobile01 camera community"
+    source_type: "community_forum"
+    organization_name: "Mobile01"
+    base_url: "https://www.mobile01.com/"
+    language: "zh-Hant"
+    region: "TW"
+    login_required: false
+    source_risk_level: "high"
+    default_usage_mode: "link_only"
+    active: true
+    notes: "Traditional Chinese camera forum/community. Planned topic/link metadata only after review."
+    policy: *community_draft_policy
+  - source_name: "DCFever community"
+    source_type: "community_forum"
+    organization_name: "DCFever"
+    base_url: "https://www.dcfever.com/"
+    language: "zh-Hant"
+    region: "HK"
+    login_required: false
+    source_risk_level: "high"
+    default_usage_mode: "link_only"
+    active: true
+    notes: "Hong Kong photography community and marketplace. Community content/user data blocked in current build."
+    policy: *community_draft_policy
+  - source_name: "DCView camera community"
+    source_type: "community_forum"
+    organization_name: "DCView"
+    base_url: "https://www.dcview.com/"
+    language: "zh-Hant"
+    region: "TW"
+    login_required: false
+    source_risk_level: "high"
+    default_usage_mode: "link_only"
+    active: true
+    notes: "Traditional Chinese camera community. Planned topic/link metadata only after review."
+    policy: *community_draft_policy
+  - source_name: "SMZDM photography gear posts"
+    source_type: "community_ugc"
+    organization_name: "什么值得买"
+    base_url: "https://post.smzdm.com/"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "high"
+    default_usage_mode: "link_only"
+    active: true
+    notes: "Purchase notes and UGC can reveal Chinese consumer sentiment, but current build may only keep links/topic metadata after approval."
+    policy: *community_draft_policy
+  - source_name: "JD camera and lens marketplace"
+    source_type: "retailer_price"
+    organization_name: "京东"
+    base_url: "https://www.jd.com/"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Chinese retail price and availability source. Reviews/Q&A/user profiles/images blocked."
+    policy: *price_policy
+  - source_name: "Tmall camera and lens marketplace"
+    source_type: "retailer_price"
+    organization_name: "天猫"
+    base_url: "https://www.tmall.com/"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "high"
+    default_usage_mode: "link_only"
+    active: true
+    notes: "Chinese marketplace candidate. High anti-bot/user-content risk; no automated price extraction until reviewed."
+    policy: &marketplace_draft_policy
+      policy_version: "v1"
+      policy_status: "draft"
+      collection_mode: "link_only"
+      robots_result: "Not approved for automated collection. Marketplace pages require source-specific legal/technical review."
+      tos_result: "Not approved for automated collection. Reviews, Q&A, seller/user data, and app/private APIs are blocked."
+      allowed_fields: ["metadata", "link", "retailer_name", "region"]
+      blocked_fields: ["raw_html", "full_text", "comments", "reviews", "qa", "user_content", "seller_profile", "pii", "avatar", "images", "private_api"]
+      store_raw_html: false
+      store_full_text: false
+      store_user_content: false
+      pii_allowed: false
+      max_requests_per_hour: 0
+      min_interval_seconds:
+      reviewer: "seed"
+      review_notes: "Planned only. Do not run automated scraping in current build."
+      effective_from: "2026-05-01"
+      effective_to:
+  - source_name: "Taobao camera and lens marketplace"
+    source_type: "retailer_price"
+    organization_name: "淘宝"
+    base_url: "https://www.taobao.com/"
+    language: "zh"
+    region: "CN"
+    login_required: true
+    source_risk_level: "high"
+    default_usage_mode: "link_only"
+    active: true
+    notes: "Chinese marketplace candidate. Treated as high risk due login/anti-bot/app surfaces; no scraping."
+    policy: *marketplace_draft_policy
+  - source_name: "Xianyu used camera marketplace"
+    source_type: "retailer_price"
+    organization_name: "闲鱼"
+    base_url: "https://www.goofish.com/"
+    language: "zh"
+    region: "CN"
+    login_required: true
+    source_risk_level: "high"
+    default_usage_mode: "link_only"
+    active: true
+    notes: "Used gear marketplace could be valuable for Chinese resale signals, but current build must not access private app/login/user data."
+    policy: *marketplace_draft_policy
+  - source_name: "Zhuomei / 卓美 photography store"
+    source_type: "retailer_price"
+    organization_name: "卓美"
+    base_url: "https://www.zm7.cn/"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Chinese specialist camera/lens retailer candidate. Price/availability facts only."
+    policy: *price_policy
+  - source_name: "Rayi / 锐意 photography store"
+    source_type: "retailer_price"
+    organization_name: "锐意"
+    base_url: "http://www.rayi.cn/static/index.htm"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Chinese specialist camera/lens retailer candidate. Price/availability facts only."
+    policy: *price_policy
+  - source_name: "Suning camera retail"
+    source_type: "retailer_price"
+    organization_name: "苏宁易购"
+    base_url: "https://www.suning.com/"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Chinese retail price/availability candidate; reviews and user data blocked."
+    policy: *price_policy
+  - source_name: "Guangcanshu / 光参数 lens tests"
+    source_type: "public_lens_database"
+    organization_name: "光参数"
+    base_url: "https://www.guangcanshu.com/"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "collect_metadata_only"
+    active: true
+    notes: "Chinese lens test/database source. Use structured metadata and derived test references only; no full text or images."
+    policy: *review_policy
+  - source_name: "CameraBeta / 相机Beta social posts"
+    source_type: "community_ugc"
+    organization_name: "相机Beta"
+    base_url: "https://www.weibo.com/camerabeta"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "high"
+    default_usage_mode: "link_only"
+    active: true
+    notes: "Chinese camera gear social/news account. High platform/UGC risk; keep as manual link/topic candidate only."
+    policy: *community_draft_policy
+  - source_name: "Bilibili camera/lens reviews"
+    source_type: "community_ugc"
+    organization_name: "哔哩哔哩"
+    base_url: "https://www.bilibili.com/"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "high"
+    default_usage_mode: "link_only"
+    active: true
+    notes: "High-value video review ecosystem, but current build must not crawl videos, subtitles, danmaku, comments, uploader identity, or private APIs."
+    policy: *community_draft_policy
+  - source_name: "Yingxiang Gou / 影像狗 video reviews"
+    source_type: "community_ugc"
+    organization_name: "影像狗"
+    base_url: "https://www.bilibili.com/"
+    language: "zh"
+    region: "CN"
+    login_required: false
+    source_risk_level: "high"
+    default_usage_mode: "link_only"
+    active: true
+    notes: "Chinese video review publisher discovered via public search metadata. Use only manually curated links unless authorized transcript/source policy exists."
+    policy: *community_draft_policy
+  - source_name: "DC Watch Japan"
+    source_type: "professional_reviews"
+    organization_name: "Impress DC Watch"
+    base_url: "https://dc.watch.impress.co.jp/"
+    language: "ja"
+    region: "JP"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "summarize_only"
+    active: true
+    notes: "Japanese camera/lens news and reviews. Store metadata and LensRate-authored Chinese summaries only; no article translation/full text."
+    policy: *review_policy
+  - source_name: "Photo Yodobashi"
+    source_type: "professional_reviews"
+    organization_name: "Yodobashi Camera"
+    base_url: "https://photo.yodobashi.com/"
+    language: "ja"
+    region: "JP"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "summarize_only"
+    active: true
+    notes: "Japanese shooting reports and lens/camera reviews. Summaries only; no sample image storage or full translation."
+    policy: *review_policy
+  - source_name: "Map Camera KASYAPA"
+    source_type: "professional_reviews"
+    organization_name: "Map Camera"
+    base_url: "https://www.mapcamera.com/"
+    language: "ja"
+    region: "JP"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "summarize_only"
+    active: true
+    notes: "Japanese retailer/editorial photo preview source. Use citation metadata and own summaries; price facts should use separate retail source."
+    policy: *review_policy
+  - source_name: "Asobinet / とるなら lens database"
+    source_type: "public_lens_database"
+    organization_name: "とるなら"
+    base_url: "https://asobinet.com/"
+    language: "ja"
+    region: "JP"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "collect_metadata_only"
+    active: true
+    notes: "Japanese lens database and review link hub. Use metadata/link references only; no full translated article storage."
+    policy: *review_policy
+  - source_name: "GANREF gear reviews"
+    source_type: "community_ugc"
+    organization_name: "GANREF"
+    base_url: "https://ganref.jp/"
+    language: "ja"
+    region: "JP"
+    login_required: false
+    source_risk_level: "high"
+    default_usage_mode: "link_only"
+    active: true
+    notes: "Japanese photo community with gear reviews and user content. High UGC risk; no user review text/images in current build."
+    policy: *community_draft_policy
+  - source_name: "Kakaku camera/lens price and reviews"
+    source_type: "price_aggregator"
+    organization_name: "価格.com"
+    base_url: "https://kakaku.com/"
+    language: "ja"
+    region: "JP"
+    login_required: false
+    source_risk_level: "high"
+    default_usage_mode: "link_only"
+    active: true
+    notes: "Japanese price/review aggregator. Valuable for price and ownership sentiment, but reviews/user profiles are blocked pending policy review."
+    policy: *marketplace_draft_policy
+  - source_name: "Yodobashi Camera retail"
+    source_type: "retailer_price"
+    organization_name: "Yodobashi Camera"
+    base_url: "https://www.yodobashi.com/"
+    language: "ja"
+    region: "JP"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Japanese retailer price/availability candidate. Product reviews/Q&A/user content blocked."
+    policy: *price_policy
+  - source_name: "Bic Camera retail"
+    source_type: "retailer_price"
+    organization_name: "Bic Camera"
+    base_url: "https://www.biccamera.com/"
+    language: "ja"
+    region: "JP"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Japanese retailer price/availability candidate. Product reviews/Q&A/user content blocked."
+    policy: *price_policy
+  - source_name: "Camera Kitamura retail"
+    source_type: "retailer_price"
+    organization_name: "カメラのキタムラ"
+    base_url: "https://shop.kitamura.jp/"
+    language: "ja"
+    region: "JP"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Japanese camera retailer and used gear candidate. Price/condition facts only."
+    policy: *price_policy
+  - source_name: "Popco.net Korea reviews"
+    source_type: "professional_reviews"
+    organization_name: "POPCO.NET"
+    base_url: "https://www.popco.net/"
+    language: "ko"
+    region: "KR"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "summarize_only"
+    active: true
+    notes: "Korean camera/lens review site. Store metadata and LensRate-authored Chinese summaries only; comments blocked."
+    policy: *review_policy
+  - source_name: "SLR Club Korea"
+    source_type: "community_forum"
+    organization_name: "SLR클럽"
+    base_url: "https://www.slrclub.com/"
+    language: "ko"
+    region: "KR"
+    login_required: false
+    source_risk_level: "high"
+    default_usage_mode: "link_only"
+    active: true
+    notes: "Korean camera community/forum. High UGC risk; topic/link metadata only after review."
+    policy: *community_draft_policy
+  - source_name: "Danawa camera/lens prices"
+    source_type: "price_aggregator"
+    organization_name: "Danawa"
+    base_url: "https://prod.danawa.com/list/?cate=12237500"
+    language: "ko"
+    region: "KR"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Korean price comparison source for lenses/camera gear. Price/spec facts only; user opinions blocked."
+    policy: *price_policy
+  - source_name: "Enuri camera/lens prices"
+    source_type: "price_aggregator"
+    organization_name: "Enuri"
+    base_url: "https://www.enuri.com/"
+    language: "ko"
+    region: "KR"
+    login_required: false
+    source_risk_level: "medium"
+    default_usage_mode: "collect_facts"
+    active: true
+    notes: "Korean price comparison source. Price/spec facts only; reviews and user data blocked."
+    policy: *price_policy
+  - source_name: "Naver Blog camera/lens posts"
+    source_type: "community_ugc"
+    organization_name: "Naver Blog"
+    base_url: "https://blog.naver.com/"
+    language: "ko"
+    region: "KR"
+    login_required: false
+    source_risk_level: "high"
+    default_usage_mode: "link_only"
+    active: true
+    notes: "Korean blog ecosystem. High UGC risk; no automated article/comment/user collection in current build."
+    policy: *community_draft_policy

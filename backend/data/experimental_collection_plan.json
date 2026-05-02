@@ -1,0 +1,2257 @@
+{
+  "generated_at": "2026-05-01T12:05:30.962276+00:00",
+  "network_accessed": false,
+  "known_sources": 83,
+  "known_lenses": 16,
+  "source_type_counts": {
+    "community_forum": 9,
+    "community_ugc": 6,
+    "official_brand_specs": 16,
+    "official_support_firmware": 8,
+    "price_aggregator": 4,
+    "professional_reviews": 21,
+    "public_lens_database": 4,
+    "retailer_price": 15
+  },
+  "decision_counts": {
+    "blocked": 19,
+    "allowed": 64
+  },
+  "block_reasons": {
+    "no current approved source policy": 19
+  },
+  "sources": [
+    {
+      "source_name": "Chiphell photography community",
+      "source_type": "community_forum",
+      "region": "CN",
+      "language": "zh",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": false,
+      "reason": "no current approved source policy",
+      "collection_mode": null,
+      "policy_id": null,
+      "network_accessed": false
+    },
+    {
+      "source_name": "DCFever community",
+      "source_type": "community_forum",
+      "region": "HK",
+      "language": "zh-Hant",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": false,
+      "reason": "no current approved source policy",
+      "collection_mode": null,
+      "policy_id": null,
+      "network_accessed": false
+    },
+    {
+      "source_name": "DCView camera community",
+      "source_type": "community_forum",
+      "region": "TW",
+      "language": "zh-Hant",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": false,
+      "reason": "no current approved source policy",
+      "collection_mode": null,
+      "policy_id": null,
+      "network_accessed": false
+    },
+    {
+      "source_name": "DPReview Forums",
+      "source_type": "community_forum",
+      "region": "global",
+      "language": "en",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": false,
+      "reason": "no current approved source policy",
+      "collection_mode": null,
+      "policy_id": null,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Fengniao / 蜂鸟网 forums",
+      "source_type": "community_forum",
+      "region": "CN",
+      "language": "zh",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": false,
+      "reason": "no current approved source policy",
+      "collection_mode": null,
+      "policy_id": null,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Mobile01 camera community",
+      "source_type": "community_forum",
+      "region": "TW",
+      "language": "zh-Hant",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": false,
+      "reason": "no current approved source policy",
+      "collection_mode": null,
+      "policy_id": null,
+      "network_accessed": false
+    },
+    {
+      "source_name": "SLR Club Korea",
+      "source_type": "community_forum",
+      "region": "KR",
+      "language": "ko",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": false,
+      "reason": "no current approved source policy",
+      "collection_mode": null,
+      "policy_id": null,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Xitek / 色影无忌 forums",
+      "source_type": "community_forum",
+      "region": "CN",
+      "language": "zh",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": false,
+      "reason": "no current approved source policy",
+      "collection_mode": null,
+      "policy_id": null,
+      "network_accessed": false
+    },
+    {
+      "source_name": "ePHOTOzine Forums",
+      "source_type": "community_forum",
+      "region": "UK",
+      "language": "en",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": false,
+      "reason": "no current approved source policy",
+      "collection_mode": null,
+      "policy_id": null,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Bilibili camera/lens reviews",
+      "source_type": "community_ugc",
+      "region": "CN",
+      "language": "zh",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": false,
+      "reason": "no current approved source policy",
+      "collection_mode": null,
+      "policy_id": null,
+      "network_accessed": false
+    },
+    {
+      "source_name": "CameraBeta / 相机Beta social posts",
+      "source_type": "community_ugc",
+      "region": "CN",
+      "language": "zh",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": false,
+      "reason": "no current approved source policy",
+      "collection_mode": null,
+      "policy_id": null,
+      "network_accessed": false
+    },
+    {
+      "source_name": "GANREF gear reviews",
+      "source_type": "community_ugc",
+      "region": "JP",
+      "language": "ja",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": false,
+      "reason": "no current approved source policy",
+      "collection_mode": null,
+      "policy_id": null,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Naver Blog camera/lens posts",
+      "source_type": "community_ugc",
+      "region": "KR",
+      "language": "ko",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": false,
+      "reason": "no current approved source policy",
+      "collection_mode": null,
+      "policy_id": null,
+      "network_accessed": false
+    },
+    {
+      "source_name": "SMZDM photography gear posts",
+      "source_type": "community_ugc",
+      "region": "CN",
+      "language": "zh",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": false,
+      "reason": "no current approved source policy",
+      "collection_mode": null,
+      "policy_id": null,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Yingxiang Gou / 影像狗 video reviews",
+      "source_type": "community_ugc",
+      "region": "CN",
+      "language": "zh",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": false,
+      "reason": "no current approved source policy",
+      "collection_mode": null,
+      "policy_id": null,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Canon China official product/spec",
+      "source_type": "official_brand_specs",
+      "region": "CN",
+      "language": "zh",
+      "operation": "sync_specs",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 81,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Canon official product/spec",
+      "source_type": "official_brand_specs",
+      "region": "US",
+      "language": "en",
+      "operation": "sync_specs",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 46,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Fujifilm X China official product/spec",
+      "source_type": "official_brand_specs",
+      "region": "CN",
+      "language": "zh",
+      "operation": "sync_specs",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 83,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Fujifilm official product/spec",
+      "source_type": "official_brand_specs",
+      "region": "global",
+      "language": "en",
+      "operation": "sync_specs",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 48,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Leica China official product/spec",
+      "source_type": "official_brand_specs",
+      "region": "CN",
+      "language": "zh",
+      "operation": "sync_specs",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 87,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Leica official product/spec",
+      "source_type": "official_brand_specs",
+      "region": "global",
+      "language": "en",
+      "operation": "sync_specs",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 52,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Nikon China official product/spec",
+      "source_type": "official_brand_specs",
+      "region": "CN",
+      "language": "zh",
+      "operation": "sync_specs",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 82,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Nikon official product/spec",
+      "source_type": "official_brand_specs",
+      "region": "US",
+      "language": "en",
+      "operation": "sync_specs",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 47,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Panasonic China official product/spec",
+      "source_type": "official_brand_specs",
+      "region": "CN",
+      "language": "zh",
+      "operation": "sync_specs",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 86,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Panasonic official product/spec",
+      "source_type": "official_brand_specs",
+      "region": "US",
+      "language": "en",
+      "operation": "sync_specs",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 51,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Sigma China official product/spec",
+      "source_type": "official_brand_specs",
+      "region": "CN",
+      "language": "zh",
+      "operation": "sync_specs",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 84,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Sigma official product/spec",
+      "source_type": "official_brand_specs",
+      "region": "global",
+      "language": "en",
+      "operation": "sync_specs",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 49,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Sony China official product/spec",
+      "source_type": "official_brand_specs",
+      "region": "CN",
+      "language": "zh",
+      "operation": "sync_specs",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 80,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Sony official product/spec",
+      "source_type": "official_brand_specs",
+      "region": "global",
+      "language": "en",
+      "operation": "sync_specs",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 45,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Tamron China official product/spec",
+      "source_type": "official_brand_specs",
+      "region": "CN",
+      "language": "zh",
+      "operation": "sync_specs",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 85,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Tamron official product/spec",
+      "source_type": "official_brand_specs",
+      "region": "global",
+      "language": "en",
+      "operation": "sync_specs",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 50,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Canon support/firmware",
+      "source_type": "official_support_firmware",
+      "region": "US",
+      "language": "en",
+      "operation": "sync_support",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 54,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Fujifilm firmware/support",
+      "source_type": "official_support_firmware",
+      "region": "global",
+      "language": "en",
+      "operation": "sync_support",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 56,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Leica downloads/support",
+      "source_type": "official_support_firmware",
+      "region": "global",
+      "language": "en",
+      "operation": "sync_support",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 60,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Nikon Download Center",
+      "source_type": "official_support_firmware",
+      "region": "global",
+      "language": "en",
+      "operation": "sync_support",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 55,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Panasonic support/firmware",
+      "source_type": "official_support_firmware",
+      "region": "US",
+      "language": "en",
+      "operation": "sync_support",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 59,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Sigma support/news",
+      "source_type": "official_support_firmware",
+      "region": "global",
+      "language": "en",
+      "operation": "sync_support",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 57,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Sony support/firmware",
+      "source_type": "official_support_firmware",
+      "region": "global",
+      "language": "en",
+      "operation": "sync_support",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 53,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Tamron firmware/support",
+      "source_type": "official_support_firmware",
+      "region": "global",
+      "language": "en",
+      "operation": "sync_support",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 58,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Danawa camera/lens prices",
+      "source_type": "price_aggregator",
+      "region": "KR",
+      "language": "ko",
+      "operation": "sync_prices",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "price",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 125,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Enuri camera/lens prices",
+      "source_type": "price_aggregator",
+      "region": "KR",
+      "language": "ko",
+      "operation": "sync_prices",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "price",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 126,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Idealo",
+      "source_type": "price_aggregator",
+      "region": "UK",
+      "language": "en",
+      "operation": "sync_prices",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "price",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 66,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Kakaku camera/lens price and reviews",
+      "source_type": "price_aggregator",
+      "region": "JP",
+      "language": "ja",
+      "operation": "sync_prices",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "price",
+        "link"
+      ],
+      "allowed": false,
+      "reason": "no current approved source policy",
+      "collection_mode": null,
+      "policy_id": null,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Amateur Photographer Reviews",
+      "source_type": "professional_reviews",
+      "region": "UK",
+      "language": "en",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "summarize_only",
+      "policy_id": 71,
+      "network_accessed": false
+    },
+    {
+      "source_name": "DC Watch Japan",
+      "source_type": "professional_reviews",
+      "region": "JP",
+      "language": "ja",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "summarize_only",
+      "policy_id": 114,
+      "network_accessed": false
+    },
+    {
+      "source_name": "DPReview",
+      "source_type": "professional_reviews",
+      "region": "global",
+      "language": "en",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "summarize_only",
+      "policy_id": 61,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Digital Camera World Reviews",
+      "source_type": "professional_reviews",
+      "region": "global",
+      "language": "en",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "summarize_only",
+      "policy_id": 73,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Fengniao / 蜂鸟网 reviews",
+      "source_type": "professional_reviews",
+      "region": "CN",
+      "language": "zh",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "summarize_only",
+      "policy_id": 88,
+      "network_accessed": false
+    },
+    {
+      "source_name": "LensTip",
+      "source_type": "professional_reviews",
+      "region": "global",
+      "language": "en",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "summarize_only",
+      "policy_id": 63,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Map Camera KASYAPA",
+      "source_type": "professional_reviews",
+      "region": "JP",
+      "language": "ja",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "summarize_only",
+      "policy_id": 116,
+      "network_accessed": false
+    },
+    {
+      "source_name": "NPhoto / 新摄影 reviews",
+      "source_type": "professional_reviews",
+      "region": "CN",
+      "language": "zh",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "summarize_only",
+      "policy_id": 93,
+      "network_accessed": false
+    },
+    {
+      "source_name": "OpticalLimits",
+      "source_type": "professional_reviews",
+      "region": "global",
+      "language": "en",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "summarize_only",
+      "policy_id": 62,
+      "network_accessed": false
+    },
+    {
+      "source_name": "PConline Digital Camera Reviews",
+      "source_type": "professional_reviews",
+      "region": "CN",
+      "language": "zh",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "summarize_only",
+      "policy_id": 92,
+      "network_accessed": false
+    },
+    {
+      "source_name": "PetaPixel Reviews",
+      "source_type": "professional_reviews",
+      "region": "global",
+      "language": "en",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "summarize_only",
+      "policy_id": 68,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Photo Yodobashi",
+      "source_type": "professional_reviews",
+      "region": "JP",
+      "language": "ja",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "summarize_only",
+      "policy_id": 115,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Photography Blog Reviews",
+      "source_type": "professional_reviews",
+      "region": "global",
+      "language": "en",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "summarize_only",
+      "policy_id": 70,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Popco.net Korea reviews",
+      "source_type": "professional_reviews",
+      "region": "KR",
+      "language": "ko",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "summarize_only",
+      "policy_id": 123,
+      "network_accessed": false
+    },
+    {
+      "source_name": "TechRadar Camera Reviews",
+      "source_type": "professional_reviews",
+      "region": "global",
+      "language": "en",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "summarize_only",
+      "policy_id": 72,
+      "network_accessed": false
+    },
+    {
+      "source_name": "The Digital Picture",
+      "source_type": "professional_reviews",
+      "region": "global",
+      "language": "en",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "summarize_only",
+      "policy_id": 67,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Waterimg / 水映菲林 lens reviews",
+      "source_type": "professional_reviews",
+      "region": "CN",
+      "language": "zh",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "summarize_only",
+      "policy_id": 95,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Xitek / 色影无忌 editorial reviews",
+      "source_type": "professional_reviews",
+      "region": "CN",
+      "language": "zh",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "summarize_only",
+      "policy_id": 89,
+      "network_accessed": false
+    },
+    {
+      "source_name": "ZOL Digital Imaging Reviews",
+      "source_type": "professional_reviews",
+      "region": "CN",
+      "language": "zh",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "summarize_only",
+      "policy_id": 90,
+      "network_accessed": false
+    },
+    {
+      "source_name": "ePHOTOzine Reviews",
+      "source_type": "professional_reviews",
+      "region": "UK",
+      "language": "en",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "summarize_only",
+      "policy_id": 69,
+      "network_accessed": false
+    },
+    {
+      "source_name": "iRentals / 兰拓相机评测",
+      "source_type": "professional_reviews",
+      "region": "CN",
+      "language": "zh",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "summarize_only",
+      "policy_id": 94,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Asobinet / とるなら lens database",
+      "source_type": "public_lens_database",
+      "region": "JP",
+      "language": "ja",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "summarize_only",
+      "policy_id": 117,
+      "network_accessed": false
+    },
+    {
+      "source_name": "DXOMARK China lens database",
+      "source_type": "public_lens_database",
+      "region": "CN",
+      "language": "zh",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "summarize_only",
+      "policy_id": 96,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Guangcanshu / 光参数 lens tests",
+      "source_type": "public_lens_database",
+      "region": "CN",
+      "language": "zh",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "summarize_only",
+      "policy_id": 110,
+      "network_accessed": false
+    },
+    {
+      "source_name": "ZOL Lens Database",
+      "source_type": "public_lens_database",
+      "region": "CN",
+      "language": "zh",
+      "operation": "summarize_reviews",
+      "requested_fields": [
+        "metadata",
+        "summary",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "summarize_only",
+      "policy_id": 91,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Adorama",
+      "source_type": "retailer_price",
+      "region": "US",
+      "language": "en",
+      "operation": "sync_prices",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "price",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 65,
+      "network_accessed": false
+    },
+    {
+      "source_name": "B&H",
+      "source_type": "retailer_price",
+      "region": "US",
+      "language": "en",
+      "operation": "sync_prices",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "price",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 64,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Bic Camera retail",
+      "source_type": "retailer_price",
+      "region": "JP",
+      "language": "ja",
+      "operation": "sync_prices",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "price",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 121,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Camera Kitamura retail",
+      "source_type": "retailer_price",
+      "region": "JP",
+      "language": "ja",
+      "operation": "sync_prices",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "price",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 122,
+      "network_accessed": false
+    },
+    {
+      "source_name": "JD camera and lens marketplace",
+      "source_type": "retailer_price",
+      "region": "CN",
+      "language": "zh",
+      "operation": "sync_prices",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "price",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 103,
+      "network_accessed": false
+    },
+    {
+      "source_name": "KEH",
+      "source_type": "retailer_price",
+      "region": "US",
+      "language": "en",
+      "operation": "sync_prices",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "price",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 78,
+      "network_accessed": false
+    },
+    {
+      "source_name": "MPB",
+      "source_type": "retailer_price",
+      "region": "global",
+      "language": "en",
+      "operation": "sync_prices",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "price",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 77,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Rayi / 锐意 photography store",
+      "source_type": "retailer_price",
+      "region": "CN",
+      "language": "zh",
+      "operation": "sync_prices",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "price",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 108,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Suning camera retail",
+      "source_type": "retailer_price",
+      "region": "CN",
+      "language": "zh",
+      "operation": "sync_prices",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "price",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 109,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Taobao camera and lens marketplace",
+      "source_type": "retailer_price",
+      "region": "CN",
+      "language": "zh",
+      "operation": "sync_prices",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "price",
+        "link"
+      ],
+      "allowed": false,
+      "reason": "no current approved source policy",
+      "collection_mode": null,
+      "policy_id": null,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Tmall camera and lens marketplace",
+      "source_type": "retailer_price",
+      "region": "CN",
+      "language": "zh",
+      "operation": "sync_prices",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "price",
+        "link"
+      ],
+      "allowed": false,
+      "reason": "no current approved source policy",
+      "collection_mode": null,
+      "policy_id": null,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Wex Photo Video",
+      "source_type": "retailer_price",
+      "region": "UK",
+      "language": "en",
+      "operation": "sync_prices",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "price",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 79,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Xianyu used camera marketplace",
+      "source_type": "retailer_price",
+      "region": "CN",
+      "language": "zh",
+      "operation": "sync_prices",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "price",
+        "link"
+      ],
+      "allowed": false,
+      "reason": "no current approved source policy",
+      "collection_mode": null,
+      "policy_id": null,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Yodobashi Camera retail",
+      "source_type": "retailer_price",
+      "region": "JP",
+      "language": "ja",
+      "operation": "sync_prices",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "price",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 120,
+      "network_accessed": false
+    },
+    {
+      "source_name": "Zhuomei / 卓美 photography store",
+      "source_type": "retailer_price",
+      "region": "CN",
+      "language": "zh",
+      "operation": "sync_prices",
+      "requested_fields": [
+        "facts",
+        "metadata",
+        "price",
+        "link"
+      ],
+      "allowed": true,
+      "reason": "allowed",
+      "collection_mode": "collect_facts",
+      "policy_id": 107,
+      "network_accessed": false
+    }
+  ],
+  "lenses": [
+    {
+      "lens_id": 35,
+      "brand": "Canon",
+      "model_name": "RF 24-70mm F2.8 L IS USM",
+      "known_source_items": 4,
+      "allowed_items": 4,
+      "blocked_items": 0,
+      "items": [
+        {
+          "source_name": "Adorama",
+          "source_type": "retailer_price",
+          "item_type": "price_page",
+          "canonical_url": "https://www.adorama.com/car2470rf.html",
+          "operation": "sync_prices",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "Canon official product/spec",
+          "source_type": "official_brand_specs",
+          "item_type": "product_page",
+          "canonical_url": "https://www.usa.canon.com/shop/p/rf24-70mm-f2-8-l-is-usm",
+          "operation": "sync_specs",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "LensTip",
+          "source_type": "professional_reviews",
+          "item_type": "review",
+          "canonical_url": "https://www.lenstip.com/lenses_reviews.html",
+          "operation": "summarize_reviews",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "summarize_only"
+        },
+        {
+          "source_name": "Canon support/firmware",
+          "source_type": "official_support_firmware",
+          "item_type": "support_page",
+          "canonical_url": "https://www.usa.canon.com/support/",
+          "operation": "sync_support",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        }
+      ]
+    },
+    {
+      "lens_id": 36,
+      "brand": "Canon",
+      "model_name": "RF 50mm F1.8 STM",
+      "known_source_items": 4,
+      "allowed_items": 4,
+      "blocked_items": 0,
+      "items": [
+        {
+          "source_name": "B&H",
+          "source_type": "retailer_price",
+          "item_type": "price_page",
+          "canonical_url": "https://www.bhphotovideo.com/c/product/1601517-REG/canon_rf_50mm_f_1_8_lens.html",
+          "operation": "sync_prices",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "Canon official product/spec",
+          "source_type": "official_brand_specs",
+          "item_type": "product_page",
+          "canonical_url": "https://www.usa.canon.com/shop/p/rf50mm-f1-8-stm",
+          "operation": "sync_specs",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "LensTip",
+          "source_type": "professional_reviews",
+          "item_type": "review",
+          "canonical_url": "https://www.lenstip.com/lenses_reviews.html#canon-rf-50",
+          "operation": "summarize_reviews",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "summarize_only"
+        },
+        {
+          "source_name": "Canon support/firmware",
+          "source_type": "official_support_firmware",
+          "item_type": "support_page",
+          "canonical_url": "https://www.usa.canon.com/support/",
+          "operation": "sync_support",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        }
+      ]
+    },
+    {
+      "lens_id": 39,
+      "brand": "Fujifilm",
+      "model_name": "XF16-55mmF2.8 R LM WR II",
+      "known_source_items": 4,
+      "allowed_items": 4,
+      "blocked_items": 0,
+      "items": [
+        {
+          "source_name": "B&H",
+          "source_type": "retailer_price",
+          "item_type": "price_page",
+          "canonical_url": "https://www.bhphotovideo.com/c/search?q=Fujifilm%20XF16-55mmF2.8%20R%20LM%20WR%20II",
+          "operation": "sync_prices",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "Fujifilm official product/spec",
+          "source_type": "official_brand_specs",
+          "item_type": "product_page",
+          "canonical_url": "https://www.fujifilm-x.com/en-us/products/lenses/xf16-55mmf28-r-lm-wr-ii/",
+          "operation": "sync_specs",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "DPReview",
+          "source_type": "professional_reviews",
+          "item_type": "review",
+          "canonical_url": "https://www.dpreview.com/products/fujifilm/lenses",
+          "operation": "summarize_reviews",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "summarize_only"
+        },
+        {
+          "source_name": "Fujifilm firmware/support",
+          "source_type": "official_support_firmware",
+          "item_type": "support_page",
+          "canonical_url": "https://www.fujifilm-x.com/global/support/download/firmware/lenses/",
+          "operation": "sync_support",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        }
+      ]
+    },
+    {
+      "lens_id": 40,
+      "brand": "Fujifilm",
+      "model_name": "XF33mmF1.4 R LM WR",
+      "known_source_items": 4,
+      "allowed_items": 4,
+      "blocked_items": 0,
+      "items": [
+        {
+          "source_name": "B&H",
+          "source_type": "retailer_price",
+          "item_type": "price_page",
+          "canonical_url": "https://www.bhphotovideo.com/c/search?q=Fujifilm%20XF33mmF1.4%20R%20LM%20WR",
+          "operation": "sync_prices",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "Fujifilm official product/spec",
+          "source_type": "official_brand_specs",
+          "item_type": "product_page",
+          "canonical_url": "https://www.fujifilm-x.com/en-us/products/lenses/xf33mmf14-r-lm-wr/",
+          "operation": "sync_specs",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "DPReview",
+          "source_type": "professional_reviews",
+          "item_type": "review",
+          "canonical_url": "https://www.dpreview.com/products/fujifilm/lenses",
+          "operation": "summarize_reviews",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "summarize_only"
+        },
+        {
+          "source_name": "Fujifilm firmware/support",
+          "source_type": "official_support_firmware",
+          "item_type": "support_page",
+          "canonical_url": "https://www.fujifilm-x.com/global/support/download/firmware/lenses/",
+          "operation": "sync_support",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        }
+      ]
+    },
+    {
+      "lens_id": 48,
+      "brand": "Leica",
+      "model_name": "APO-Summicron-SL 35 f/2 ASPH.",
+      "known_source_items": 4,
+      "allowed_items": 4,
+      "blocked_items": 0,
+      "items": [
+        {
+          "source_name": "B&H",
+          "source_type": "retailer_price",
+          "item_type": "price_page",
+          "canonical_url": "https://www.bhphotovideo.com/c/search?q=Leica%20APO-Summicron-SL%2035%20f%2F2%20ASPH",
+          "operation": "sync_prices",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "Leica official product/spec",
+          "source_type": "official_brand_specs",
+          "item_type": "product_page",
+          "canonical_url": "https://leica-camera.com/en-US/photography/lenses/sl/apo-summicron-sl-35mm-f2-asph",
+          "operation": "sync_specs",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "DPReview",
+          "source_type": "professional_reviews",
+          "item_type": "review",
+          "canonical_url": "https://www.dpreview.com/products/leica/lenses#apo35",
+          "operation": "summarize_reviews",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "summarize_only"
+        },
+        {
+          "source_name": "Leica downloads/support",
+          "source_type": "official_support_firmware",
+          "item_type": "support_page",
+          "canonical_url": "https://leica-camera.com/en-US/downloads",
+          "operation": "sync_support",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        }
+      ]
+    },
+    {
+      "lens_id": 47,
+      "brand": "Leica",
+      "model_name": "Summicron-SL 35 f/2 ASPH.",
+      "known_source_items": 4,
+      "allowed_items": 4,
+      "blocked_items": 0,
+      "items": [
+        {
+          "source_name": "B&H",
+          "source_type": "retailer_price",
+          "item_type": "price_page",
+          "canonical_url": "https://www.bhphotovideo.com/c/search?q=Leica%20Summicron-SL%2035%20f%2F2%20ASPH",
+          "operation": "sync_prices",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "Leica official product/spec",
+          "source_type": "official_brand_specs",
+          "item_type": "product_page",
+          "canonical_url": "https://leica-camera.com/en-US/photography/lenses/sl/summicron-sl-35mm-f2-asph",
+          "operation": "sync_specs",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "DPReview",
+          "source_type": "professional_reviews",
+          "item_type": "review",
+          "canonical_url": "https://www.dpreview.com/products/leica/lenses",
+          "operation": "summarize_reviews",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "summarize_only"
+        },
+        {
+          "source_name": "Leica downloads/support",
+          "source_type": "official_support_firmware",
+          "item_type": "support_page",
+          "canonical_url": "https://leica-camera.com/en-US/downloads",
+          "operation": "sync_support",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        }
+      ]
+    },
+    {
+      "lens_id": 37,
+      "brand": "Nikon",
+      "model_name": "NIKKOR Z 24-70mm f/2.8 S",
+      "known_source_items": 4,
+      "allowed_items": 4,
+      "blocked_items": 0,
+      "items": [
+        {
+          "source_name": "B&H",
+          "source_type": "retailer_price",
+          "item_type": "price_page",
+          "canonical_url": "https://www.bhphotovideo.com/c/search?q=Nikon%20Z%2024-70mm%20f%2F2.8%20S",
+          "operation": "sync_prices",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "Nikon official product/spec",
+          "source_type": "official_brand_specs",
+          "item_type": "product_page",
+          "canonical_url": "https://www.nikonusa.com/p/nikkor-z-24-70mm-f28-s/20089",
+          "operation": "sync_specs",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "OpticalLimits",
+          "source_type": "professional_reviews",
+          "item_type": "review",
+          "canonical_url": "https://opticallimits.com/",
+          "operation": "summarize_reviews",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "summarize_only"
+        },
+        {
+          "source_name": "Nikon Download Center",
+          "source_type": "official_support_firmware",
+          "item_type": "support_page",
+          "canonical_url": "https://downloadcenter.nikonimglib.com/",
+          "operation": "sync_support",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        }
+      ]
+    },
+    {
+      "lens_id": 38,
+      "brand": "Nikon",
+      "model_name": "NIKKOR Z 50mm f/1.8 S",
+      "known_source_items": 4,
+      "allowed_items": 4,
+      "blocked_items": 0,
+      "items": [
+        {
+          "source_name": "B&H",
+          "source_type": "retailer_price",
+          "item_type": "price_page",
+          "canonical_url": "https://www.bhphotovideo.com/c/search?q=Nikon%20Z%2050mm%20f%2F1.8%20S",
+          "operation": "sync_prices",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "Nikon official product/spec",
+          "source_type": "official_brand_specs",
+          "item_type": "product_page",
+          "canonical_url": "https://www.nikonusa.com/en/nikon-products/product/mirrorless-lenses/nikkor-z-50mm-f%2F1.8-s.html",
+          "operation": "sync_specs",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "OpticalLimits",
+          "source_type": "professional_reviews",
+          "item_type": "review",
+          "canonical_url": "https://opticallimits.com/",
+          "operation": "summarize_reviews",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "summarize_only"
+        },
+        {
+          "source_name": "Nikon Download Center",
+          "source_type": "official_support_firmware",
+          "item_type": "support_page",
+          "canonical_url": "https://downloadcenter.nikonimglib.com/en/products/503/NIKKOR_Z_50mm_f_18_S.html",
+          "operation": "sync_support",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        }
+      ]
+    },
+    {
+      "lens_id": 46,
+      "brand": "Panasonic",
+      "model_name": "LUMIX S 50mm F1.8",
+      "known_source_items": 4,
+      "allowed_items": 4,
+      "blocked_items": 0,
+      "items": [
+        {
+          "source_name": "B&H",
+          "source_type": "retailer_price",
+          "item_type": "price_page",
+          "canonical_url": "https://www.bhphotovideo.com/c/search?q=Panasonic%20LUMIX%20S%2050mm%20F1.8",
+          "operation": "sync_prices",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "Panasonic official product/spec",
+          "source_type": "official_brand_specs",
+          "item_type": "product_page",
+          "canonical_url": "https://help.na.panasonic.com/answers/features-and-specifications-lumix-lens-model-s-s50/",
+          "operation": "sync_specs",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "LensTip",
+          "source_type": "professional_reviews",
+          "item_type": "review",
+          "canonical_url": "https://www.lenstip.com/lenses_reviews.html#panasonic-s50",
+          "operation": "summarize_reviews",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "summarize_only"
+        },
+        {
+          "source_name": "Panasonic support/firmware",
+          "source_type": "official_support_firmware",
+          "item_type": "support_page",
+          "canonical_url": "https://help.na.panasonic.com/answers/s-s50-firmware-updates-improvements/",
+          "operation": "sync_support",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        }
+      ]
+    },
+    {
+      "lens_id": 45,
+      "brand": "Panasonic",
+      "model_name": "LUMIX S PRO 24-70mm F2.8",
+      "known_source_items": 4,
+      "allowed_items": 4,
+      "blocked_items": 0,
+      "items": [
+        {
+          "source_name": "B&H",
+          "source_type": "retailer_price",
+          "item_type": "price_page",
+          "canonical_url": "https://www.bhphotovideo.com/c/search?q=Panasonic%20LUMIX%20S%20PRO%2024-70mm%20F2.8",
+          "operation": "sync_prices",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "Panasonic official product/spec",
+          "source_type": "official_brand_specs",
+          "item_type": "product_page",
+          "canonical_url": "https://help.na.panasonic.com/answers/features-and-specifications-lumix-lens-model-s-e2470/",
+          "operation": "sync_specs",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "LensTip",
+          "source_type": "professional_reviews",
+          "item_type": "review",
+          "canonical_url": "https://www.lenstip.com/lenses_reviews.html#panasonic-24-70",
+          "operation": "summarize_reviews",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "summarize_only"
+        },
+        {
+          "source_name": "Panasonic support/firmware",
+          "source_type": "official_support_firmware",
+          "item_type": "support_page",
+          "canonical_url": "https://help.na.panasonic.com/",
+          "operation": "sync_support",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        }
+      ]
+    },
+    {
+      "lens_id": 41,
+      "brand": "Sigma",
+      "model_name": "24-70mm F2.8 DG DN II | Art",
+      "known_source_items": 4,
+      "allowed_items": 4,
+      "blocked_items": 0,
+      "items": [
+        {
+          "source_name": "B&H",
+          "source_type": "retailer_price",
+          "item_type": "price_page",
+          "canonical_url": "https://www.bhphotovideo.com/c/search?q=Sigma%2024-70mm%20F2.8%20DG%20DN%20II%20Art",
+          "operation": "sync_prices",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "Sigma official product/spec",
+          "source_type": "official_brand_specs",
+          "item_type": "product_page",
+          "canonical_url": "https://www.sigma-global.com/en/lenses/a024_24_70_28_ii/",
+          "operation": "sync_specs",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "OpticalLimits",
+          "source_type": "professional_reviews",
+          "item_type": "review",
+          "canonical_url": "https://opticallimits.com/",
+          "operation": "summarize_reviews",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "summarize_only"
+        },
+        {
+          "source_name": "Sigma support/news",
+          "source_type": "official_support_firmware",
+          "item_type": "support_page",
+          "canonical_url": "https://www.sigma-global.com/en/news/",
+          "operation": "sync_support",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        }
+      ]
+    },
+    {
+      "lens_id": 42,
+      "brand": "Sigma",
+      "model_name": "56mm F1.4 DC DN | Contemporary",
+      "known_source_items": 4,
+      "allowed_items": 4,
+      "blocked_items": 0,
+      "items": [
+        {
+          "source_name": "B&H",
+          "source_type": "retailer_price",
+          "item_type": "price_page",
+          "canonical_url": "https://www.bhphotovideo.com/c/search?q=Sigma%2056mm%20F1.4%20DC%20DN",
+          "operation": "sync_prices",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "Sigma official product/spec",
+          "source_type": "official_brand_specs",
+          "item_type": "product_page",
+          "canonical_url": "https://www.sigma-global.com/en/lenses/c018_56_14/",
+          "operation": "sync_specs",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "OpticalLimits",
+          "source_type": "professional_reviews",
+          "item_type": "review",
+          "canonical_url": "https://opticallimits.com/",
+          "operation": "summarize_reviews",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "summarize_only"
+        },
+        {
+          "source_name": "Sigma support/news",
+          "source_type": "official_support_firmware",
+          "item_type": "support_page",
+          "canonical_url": "https://www.sigma-global.com/en/news/",
+          "operation": "sync_support",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        }
+      ]
+    },
+    {
+      "lens_id": 33,
+      "brand": "Sony",
+      "model_name": "FE 24-70mm F2.8 GM II",
+      "known_source_items": 4,
+      "allowed_items": 4,
+      "blocked_items": 0,
+      "items": [
+        {
+          "source_name": "B&H",
+          "source_type": "retailer_price",
+          "item_type": "price_page",
+          "canonical_url": "https://www.bhphotovideo.com/c/product/1702384-REG/sony_fe_24_70mm_f_2_8_gm.html",
+          "operation": "sync_prices",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "Sony official product/spec",
+          "source_type": "official_brand_specs",
+          "item_type": "product_page",
+          "canonical_url": "https://www.sony.com/en-ci/lenses/products/sel2470gm2",
+          "operation": "sync_specs",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "DPReview",
+          "source_type": "professional_reviews",
+          "item_type": "review",
+          "canonical_url": "https://www.dpreview.com/products/sony/lenses/sony_fe_24-70_2p8_gm_ii",
+          "operation": "summarize_reviews",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "summarize_only"
+        },
+        {
+          "source_name": "Sony support/firmware",
+          "source_type": "official_support_firmware",
+          "item_type": "support_page",
+          "canonical_url": "https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel2470gm2/downloads",
+          "operation": "sync_support",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        }
+      ]
+    },
+    {
+      "lens_id": 34,
+      "brand": "Sony",
+      "model_name": "FE 50mm F1.4 GM",
+      "known_source_items": 4,
+      "allowed_items": 4,
+      "blocked_items": 0,
+      "items": [
+        {
+          "source_name": "B&H",
+          "source_type": "retailer_price",
+          "item_type": "price_page",
+          "canonical_url": "https://www.bhphotovideo.com/c/product/1751725-REG/sony_fe_50mm_f_1_4_gm.html",
+          "operation": "sync_prices",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "Sony official product/spec",
+          "source_type": "official_brand_specs",
+          "item_type": "product_page",
+          "canonical_url": "https://www.sony.com/en-ci/lenses/products/sel50f14gm",
+          "operation": "sync_specs",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "DPReview",
+          "source_type": "professional_reviews",
+          "item_type": "review",
+          "canonical_url": "https://www.dpreview.com/products/sony/lenses/sony_fe_50_1p4_gm",
+          "operation": "summarize_reviews",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "summarize_only"
+        },
+        {
+          "source_name": "Sony support/firmware",
+          "source_type": "official_support_firmware",
+          "item_type": "support_page",
+          "canonical_url": "https://www.sony.com/electronics/support/lenses-e-mount-lenses/sel50f14gm/downloads",
+          "operation": "sync_support",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        }
+      ]
+    },
+    {
+      "lens_id": 44,
+      "brand": "Tamron",
+      "model_name": "17-50mm F/4 Di III VXD",
+      "known_source_items": 4,
+      "allowed_items": 4,
+      "blocked_items": 0,
+      "items": [
+        {
+          "source_name": "B&H",
+          "source_type": "retailer_price",
+          "item_type": "price_page",
+          "canonical_url": "https://www.bhphotovideo.com/c/search?q=Tamron%2017-50mm%20F%2F4%20Di%20III%20VXD",
+          "operation": "sync_prices",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "Tamron official product/spec",
+          "source_type": "official_brand_specs",
+          "item_type": "product_page",
+          "canonical_url": "https://www.tamron.com/global/consumer/lenses/a068/",
+          "operation": "sync_specs",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "DPReview",
+          "source_type": "professional_reviews",
+          "item_type": "review",
+          "canonical_url": "https://www.dpreview.com/products/tamron/lenses#a068",
+          "operation": "summarize_reviews",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "summarize_only"
+        },
+        {
+          "source_name": "Tamron firmware/support",
+          "source_type": "official_support_firmware",
+          "item_type": "support_page",
+          "canonical_url": "https://www.tamron.com/global/consumer/support/download/firmware/",
+          "operation": "sync_support",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        }
+      ]
+    },
+    {
+      "lens_id": 43,
+      "brand": "Tamron",
+      "model_name": "28-75mm F/2.8 Di III VXD G2",
+      "known_source_items": 4,
+      "allowed_items": 4,
+      "blocked_items": 0,
+      "items": [
+        {
+          "source_name": "B&H",
+          "source_type": "retailer_price",
+          "item_type": "price_page",
+          "canonical_url": "https://www.bhphotovideo.com/c/search?q=Tamron%2028-75mm%20F%2F2.8%20Di%20III%20VXD%20G2",
+          "operation": "sync_prices",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "Tamron official product/spec",
+          "source_type": "official_brand_specs",
+          "item_type": "product_page",
+          "canonical_url": "https://www.tamron.com/global/consumer/lenses/a063/",
+          "operation": "sync_specs",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        },
+        {
+          "source_name": "DPReview",
+          "source_type": "professional_reviews",
+          "item_type": "review",
+          "canonical_url": "https://www.dpreview.com/products/tamron/lenses",
+          "operation": "summarize_reviews",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "summarize_only"
+        },
+        {
+          "source_name": "Tamron firmware/support",
+          "source_type": "official_support_firmware",
+          "item_type": "support_page",
+          "canonical_url": "https://www.tamron.com/global/consumer/support/download/firmware/",
+          "operation": "sync_support",
+          "allowed": true,
+          "reason": "allowed",
+          "collection_mode": "collect_facts"
+        }
+      ]
+    }
+  ]
+}
